@@ -258,7 +258,69 @@ https://raw.githubusercontent.com/ianwiki-dev/Ian-Advertising-Blocking/main/alli
 - `python3 scripts/build_abp.py --check-diff --stats-json` 로 두 파일을 빌드한 뒤
   **`allinone-abp.txt` · `allinone-abp-ultra.txt` 에 실제 규칙 변화가 있을 때만** 커밋:
   - 타임스탬프(`! Version`, `! Last modified`)만 바뀌고 규칙 본문이 같으면 파일을 다시 쓰지 않아 커밋이 생기지 않습니다.
-  - 규칙이 바뀌면 `chore: allinone-abp.txt 자동 갱신 (YYYY-MM-DD HH:MM KST)` 커밋이 올라갑니다.
+  - 규칙이 바뀌면 `chore: allinone-abp 필터 자동 갱신 (YYYY-MM-DD HH:MM KST)` 커밋이 올라갑니다.
+
+> ⚠️ **워크플로 파일이 저장소에 아직 없다면** — Pickle GitHub 연결 앱에 `workflows` 권한이 없으면 GitHub가 워크플로 파일 푸시를 거부합니다.
+> 그때는 GitHub 웹에서 **Add file → Create new file** 로 파일 이름 `.github/workflows/update.yml` 을 만들고 아래 내용을 그대로 붙여넣어 커밋하면 자동 갱신이 시작됩니다.
+>
+> ```yaml
+> # Copyright (c) 2026 김이안 (@ianwiki-dev) — https://github.com/ianwiki-dev/Ian-Advertising-Blocking
+> # License: TSL v1 (https://tsl-v1.ianwiki.kr) — 이 워크플로(운영 자료)에 적용.
+> # 생성 산출물 allinone-abp.txt · allinone-abp-ultra.txt 와 업스트림 필터는 TSL v1 미적용(각 원저작자 라이선스).
+> name: Update allinone-abp.txt
+>
+> on:
+>   schedule:
+>     # 매일 04:00 KST (UTC 19:00) — 한국 시간 새벽 4시
+>     - cron: "0 19 * * *"
+>   workflow_dispatch:
+>
+> permissions:
+>   contents: write
+>
+> concurrency:
+>   group: update-allinone-abp
+>   cancel-in-progress: false
+>
+> jobs:
+>   build:
+>     runs-on: ubuntu-latest
+>     timeout-minutes: 25
+>     steps:
+>       - name: Checkout
+>         uses: actions/checkout@v4
+>
+>       - name: Set up Python
+>         uses: actions/setup-python@v5
+>         with:
+>           python-version: "3.12"
+>
+>       - name: Build allinone-abp.txt (main + ultra)
+>         run: python3 scripts/build_abp.py --check-diff --stats-json | tee build.log
+>
+>       - name: Commit and push if rules changed
+>         run: |
+>           if git diff --quiet -- allinone-abp.txt allinone-abp-ultra.txt; then
+>             echo "규칙 변경 없음 — 커밋을 생략합니다."
+>             exit 0
+>           fi
+>           git config user.name "github-actions[bot]"
+>           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+>           git add allinone-abp.txt allinone-abp-ultra.txt
+>           git commit -m "chore: allinone-abp 필터 자동 갱신 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST'))"
+>           git push
+>
+>       - name: Append build summary
+>         if: always()
+>         run: |
+>           {
+>             echo "### allinone-abp 필터 빌드 결과"
+>             echo '```'
+>             if [ -f build.log ]; then grep -v '^\[fetch\]' build.log | sed -n '1,90p'; fi
+>             echo '```'
+>           } >> "$GITHUB_STEP_SUMMARY"
+> ```
+> 위 전문은 빌드 스크립트와 함께 관리되는 `.github/workflows/update.yml` 파일과 **완전히 동일**합니다. 파일을 직접 올리는 경우에도 이 내용을 그대로 사용하세요.
 
 ---
 
