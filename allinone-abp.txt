@@ -1,10 +1,10 @@
 [Adblock Plus 2.0]
 ! Title: ian-abp-allinone — 올인원 ABP 광고·추적·악성도메인 차단 필터
 ! Description: 삼성 브라우저용 ABP(Adblock Plus 2.0) 호환 한국어·영어·배너·추적·악성 도메인 올인원 필터 (자동 갱신)
-! Version: 20261230.2330
+! Version: 20261231.0924
 ! Expires: 1 days
 ! Homepage: https://github.com/ianwiki-dev/Ian-Advertising-Blocking
-! Last modified: 30 Dec 2026 23:30 +0900
+! Last modified: 31 Dec 2026 09:24 +0900
 ! License: GPL-3.0 (third-party upstream filters); build tooling under TSL v1 (https://tsl-v1.ianwiki.kr)
 ! Copyright (c) 2026 김이안 (@ianwiki-dev) — https://github.com/ianwiki-dev/Ian-Advertising-Blocking
 ! 이 파일과 포함된 업스트림 필터에는 TSL v1 이 적용되지 않으며,
@@ -14,7 +14,7 @@
 ! 생성기: scripts/build_abp.py · GitHub Actions가 매일 04:00 (KST) 갱신 시도
 ! 구독 URL: https://raw.githubusercontent.com/ianwiki-dev/Ian-Advertising-Blocking/main/allinone-abp.txt
 ! 미러 URL: https://cdn.jsdelivr.net/gh/ianwiki-dev/Ian-Advertising-Blocking@main/allinone-abp.txt
-! 규칙 수: 281467
+! 규칙 수: 281643
 ! 구성: 한국어 광고(YousList·List-KR·filterslists-KO) + 글로벌 광고/배너(EasyList·AdGuard Mobile·Base)
 !       + 추적·채굴(EasyPrivacy·Peter Lowe·NoCoin) + 방해 요소(AdGuard Cookies·Mobile App·Popups·Other)
 !       + 안티 애드블록/우회 대응(Adblock Warning Removal List·ABP Filters anti-cv)
@@ -11513,7 +11513,7 @@ web.joongna.com#@#ins.adsbygoogle[data-ad-client]:not([data-matched-content-ui-t
 x86.co.kr#@#.download_ad
 
 ! ========================================================================
-! [2/6 글로벌 광고 + 배너 (Global Ads & Banners)] — EasyList · AdGuard Mobile Ads · AdGuard Base (140826 rules)
+! [2/6 글로벌 광고 + 배너 (Global Ads & Banners)] — EasyList · AdGuard Mobile Ads · AdGuard Base (140990 rules)
 ! ========================================================================
 %3C?php%20echo%20substr(md5(microtime())$popup
 &abt=0&red=1*&tid=
@@ -12002,7 +12002,7 @@ x86.co.kr#@#.download_ad
 /[a-z0-9]{8,}.[a-z]{3,}/$xmlhttprequest,third-party,domain=tapeantiads.com
 /[a-z]{12,}\.com\//$script,third-party,domain=swiftload.io
 /\.[a-z][a-z][a-z]\/$/$xmlhttprequest,third-party,domain=aniwatchtv.to|goku.sx
-/\.[a-z]{2,6}\/[0-9A-Za-z]{5,8}\.js$/$script,third-party,domain=bestjavporn.com|ero-anime.website|javdock.com|javtiful.com|onscreens.me|hdpornflix.com|supjav.com|analdin.com|up4fun.top|thefantazy.com
+/\.[a-z]{2,6}\/[0-9A-Za-z]{5,8}\.js$/$script,third-party,domain=bestjavporn.com|ero-anime.website|javdock.com|javtiful.com|onscreens.me|hdpornflix.com|supjav.com|analdin.com|up4fun.top|thefantazy.com|rubyvod.com
 /\.[a-z]{2,6}\/[0-9A-Za-z]{5,8}\.js$/$script,~third-party,domain=love4porn.com|suptube.com|upload-pics.com
 /\.[a-z]{3,5}\/[0-9a-z]{8,12}\/[0-9a-z]{8,12}\.js$/$script,domain=555.porn|hclips.com|hdzog.com|hotmovs.com|imzog.com|inporn.com|javdaddy.com|porn555.com|pornforrelax.com|porngo.tube|pornj.com|pornl.com|pornq.com|porntop.com|pornzog.com|privatehomeclips.com|puporn.com|see.xxx|senzuri.tube|shemalez.com|shemalez.tube|sss.xxx|thegay.com|thegay.tube|tubepornclassic.com|tuberel.com|txxx.com|txxx.tube|txxxporn.tube|upornia.com|upornia.tube|vjav.com|vjav.tube|voyeurhit.com|vxxx.com|bdsmx.tube|blackporn.tube|mrgay.tube|bigdick.tube|xmilf.com|voyeurhit.tube|hdzog.tube|teenorgy.video|hotmovs.tube|asiantv.fun|pornclassic.tube|in-porn.com|manysex.com|onlyporn.tube|manysex.tube|aniporn.com|abxxx.com|gaytxxx.com|xjav.tube|abjav.com|transtxxx.com|pornl.tube|desi-porn.tube|desi-porn.xyz|ourgay.tube|fuxxx.com|lesbigo.com|uanal.com|pornuse.com|abbdsm.com|abgay.tube|abmilf.com|abtranny.com|teen21.com|peporn.com|porn-latina.com|keporn.com|boobse.com|gfthai.com|01tube.com|mrgay.com|txxx.me
 /\.cloudfront\.net\/\?[a-z][a-z][a-z][a-z]?[a-z]?=[0-9][0-9][0-9][0-9][0-9][0-9][0-9]?$/$script,xmlhttprequest,third-party,match-case
@@ -13543,6 +13543,7 @@ x86.co.kr#@#.download_ad
 ://creative.*/widgets/Player?
 ://creative.*/widgets/Spot/lib.js$third-party
 ://creative.*/widgets/v4/Universal?$subdocument,third-party
+://go.$xmlhttprequest,domain=cum.st
 ://gom.ge/cookie.js
 ://link-file-*.*.*/*/$popup
 ://loader.*.com/loader.min.js|$script,~third-party
@@ -13943,6 +13944,7 @@ youtube.com/get_video_info?*=adunit&
 ||1090pjopm.de^
 ||1096a19ef7.9114cb3f68.com^
 ||10dc04504e.com^
+||10e7c46519.com^
 ||10f8fc8a55.com^
 ||10minutemail.com/ub/ub.js
 ||10q6e9ne5.de^
@@ -14385,6 +14387,7 @@ youtube.com/get_video_info?*=adunit&
 ||1v.5vfk9hllh6jbkiylrlu.cyou^
 ||1vmgvbej7f5mgjmvpng9c4xi.cfd^
 ||1vnm.qlqcl2jzfhvv2g3vz.cyou^
+||1vrjr5pt8iu7xne3ve72.rest^
 ||1vtkmu16.xyz^
 ||1warie.com^$third-party
 ||1watchmygf.com/js/mes.js
@@ -16681,6 +16684,7 @@ youtube.com/get_video_info?*=adunit&
 ||54c1aae895.f4cd8a8bf0.com^
 ||54eqb1xnixcyzjz.rest^
 ||54kefu.net^$third-party
+||54y75qvw8ojzkh.rest^
 ||5535014.notify6.com^
 ||5542538.notify6.com^
 ||554koaylwga7.top^$popup
@@ -16857,6 +16861,7 @@ youtube.com/get_video_info?*=adunit&
 ||5qryjrx3.xyz^
 ||5qtcc.h57ozk5mkk8z62fmumtkm.cyou^
 ||5r4nr.n16mifeycup675knr5776.cyou^
+||5rck1et31ojpne6v572tue4i86j8k964g.rest^
 ||5rgh87i44.zo5etlmx5mzx7wxcw.cyou^
 ||5ro76jxwweylgt18rm56qw.cfd^
 ||5rwx.hf8z1m8f618irqhqoy1oq7.cyou^
@@ -17130,6 +17135,7 @@ youtube.com/get_video_info?*=adunit&
 ||6u3ltk36xi.95tfxmtiijq5hh97ubrkbo4t7.cfd^
 ||6u6myfb2uwoobc.rest^
 ||6u8no5fq2f2r51.rest^
+||6uw7v7297jb1epo21mmixqee136xic.cfd^
 ||6v41p4bsq.com^
 ||6v5lljx5tj283h.rest^
 ||6w85rh77c39hnr3woelk2gf.cfd^
@@ -17365,6 +17371,7 @@ youtube.com/get_video_info?*=adunit&
 ||7jo52b7qpyz4y76.rest^
 ||7joejgzrw.rl4bnl49m3ky7qhgtyyl8lju9r1om9w.cfd^
 ||7jrahgc.de^
+||7k89cry4xeb41mn95mw4.cfd^
 ||7lyonline.com^
 ||7me0ssd6.de^
 ||7mv57j214eeb4ky5.cfd^
@@ -18198,6 +18205,7 @@ youtube.com/get_video_info?*=adunit&
 ||aaaaaco.com^
 ||aaacompany.net^
 ||aaaconnect.info^
+||aaalqvddyjrji.site^
 ||aab.devicetests.com^$script
 ||aab.faperoni.com^
 ||aab.taboohome.com^
@@ -18229,6 +18237,7 @@ youtube.com/get_video_info?*=adunit&
 ||aajumjptgqnah.website^
 ||aakbsrffmrrae.site^
 ||aakvewesiefbx.website^
+||aakxlwyilusen.online^
 ||aalbgrdodi.com^
 ||aalhykiewihuy.website^
 ||aaljgufqhdgwg.space^
@@ -18611,6 +18620,7 @@ youtube.com/get_video_info?*=adunit&
 ||acltickza.in^
 ||acme.vidox.net^
 ||acmexxx.com^$third-party
+||acmicblumejizya.cyou^
 ||acmxyvvvtitfh.site^
 ||acnofmfu.in^
 ||acoasmvariermunguba.cyou^
@@ -19426,6 +19436,7 @@ youtube.com/get_video_info?*=adunit&
 ||adopstar.uk^
 ||adoptim.com^$third-party
 ||adoptum.net^
+||adorablebagel.com^
 ||adorablebass.com^
 ||adorablebonnet.biz^
 ||adorablecheese.org^
@@ -20611,6 +20622,7 @@ youtube.com/get_video_info?*=adunit&
 ||agmtrk.com^
 ||agnatdovens.rest^
 ||agnelbehung.com^
+||agnexpmkesrob.space^
 ||agnizequeach.cfd^
 ||agnruzedegphs.site^
 ||agnxvbmnjekvk.space^
@@ -20765,6 +20777,7 @@ youtube.com/get_video_info?*=adunit&
 ||aiocwtzty.com^
 ||aiopfjpikqblq.space^
 ||aiosearch.com/vpn/warning*.html
+||aiplmecwkzfzr.space^
 ||aipmedia.com^$third-party
 ||aiqidwcfrm.com^
 ||airbornvolente.cfd^
@@ -21022,6 +21035,7 @@ youtube.com/get_video_info?*=adunit&
 ||alderdesk.site^
 ||aldersnowflake.com^
 ||aldidequegh.cfd^
+||aldineisabel.com^
 ||aldoct.xyz^
 ||aldosesmajeure.com^
 ||aldyrtdxccuep.space^
@@ -21492,6 +21506,7 @@ youtube.com/get_video_info?*=adunit&
 ||amusedanswer.com^
 ||amusedaspen.mobi^
 ||amusedaster.me^
+||amusedcactus.com^
 ||amuseddish.com^
 ||amusedflower.info^
 ||amusedlamp.com^
@@ -23274,6 +23289,7 @@ youtube.com/get_video_info?*=adunit&
 ||avlmy.com^$popup
 ||avmakravzqfvj.space^
 ||avmmsekplixsk.space^
+||avmrtotpua.de^
 ||avmviiih.com^
 ||avn.com/server/
 ||avnhqqqoljvgf.space^
@@ -23796,6 +23812,7 @@ youtube.com/get_video_info?*=adunit&
 ||babicheswivet.com^
 ||babisharzawa.com^
 ||bablace.com^$third-party
+||bablahsigns.cyou^
 ||babmc.com^
 ||baboon.naxon.dev^
 ||baboon.vacanti.com^
@@ -24614,6 +24631,7 @@ youtube.com/get_video_info?*=adunit&
 ||belashjubiles.com^
 ||belated-knowledge.pro^
 ||belatedexternal.com^
+||belateprius.com^
 ||belavoplay.com^
 ||belavoplay.com^$popup
 ||belchedleud.click^
@@ -24787,6 +24805,7 @@ youtube.com/get_video_info?*=adunit&
 ||bestanimegame.com^$popup
 ||bestblackhatforum.com/images/ads/$image
 ||bestblackhatforum.com/images/my_compas/
+||bestborder.biz^
 ||bestchainconnection.com^
 ||bestchainconnection.com^$document
 ||bestchainconnection.com^$popup
@@ -25078,6 +25097,7 @@ youtube.com/get_video_info?*=adunit&
 ||bhmvjzkbgjirc.website^
 ||bhoowroaycaai.online^
 ||bhoyburgul.cyou^
+||bhpareqcczscn.site^
 ||bhphoto.com/ezbanner/
 ||bhphotovideo.com/bimages/photodeals-do.gif
 ||bhpiegtkglvba.online^
@@ -25438,6 +25458,7 @@ youtube.com/get_video_info?*=adunit&
 ||bjakdrhlfhoym.online^
 ||bjakku.com^
 ||bjdnqdbmktbhm.website^
+||bjdobjfqbkkpw.online^
 ||bjexieqolgtap.space^
 ||bjfkvoefawvwv.site^
 ||bjgjunljwykym.space^
@@ -25522,6 +25543,7 @@ youtube.com/get_video_info?*=adunit&
 ||bkuntihdhjwpd.site^
 ||bkvgymxeiresc.online^
 ||bkvheslygnluu.website^
+||bkvmnqeltiscj.website^
 ||bkvoydbakinlq.online^
 ||bkxnutagaejor.online^
 ||bkxsdhfljwjlc.online^
@@ -25873,6 +25895,7 @@ youtube.com/get_video_info?*=adunit&
 ||bmkmnxqk.com^
 ||bmknmzsaiscwk.online^
 ||bmkz57b79pxk.com^
+||bmlysurlcclhh.online^
 ||bmm.21gz6c7fxkbehu.cyou^
 ||bmmads.com^
 ||bmmads.com^$document
@@ -26404,6 +26427,7 @@ youtube.com/get_video_info?*=adunit&
 ||boyzyehxhigco.space^
 ||bozgtxalqohrq.space^
 ||bozhizunyule.go-static.info^
+||bozosbusier.com^
 ||bp.6298i8c3ehjxrjcq.cyou^
 ||bp.blogspot.com/*-300x250.$domain=myreadingmanga.info
 ||bp.blogspot.com/*.gif$domain=anime-sugoi.com
@@ -26820,6 +26844,7 @@ youtube.com/get_video_info?*=adunit&
 ||brxuzgpjnykea.website^
 ||bryanyippie.com^
 ||brygella.com^
+||bryvsfechnmtq.website^
 ||brzbrjycauqcf.site^
 ||brzhwnzizcllp.site^
 ||brzz.starwank.com^
@@ -26908,6 +26933,7 @@ youtube.com/get_video_info?*=adunit&
 ||btkkzsdpmpmxi.online^
 ||btkpfrvcrfbvx.site^
 ||btlohckkeiq.com^
+||btlthmgpfuxch.site^
 ||btlzaneopgiie.site^
 ||btmfmxyaqusyv.site^
 ||btoazujuhpoca.space^
@@ -27138,6 +27164,7 @@ youtube.com/get_video_info?*=adunit&
 ||buransstales.com^
 ||burantawnily.com^
 ||burbarkholpen.com^
+||burbarkquiesce.cyou^
 ||burbledprilledmakua.qpon^
 ||burblycatted.com^
 ||burclar12.goaserv.com^
@@ -27468,6 +27495,7 @@ youtube.com/get_video_info?*=adunit&
 ||bzlhbajvnuatq.site^
 ||bzltavhalapzv.online^
 ||bzmhcaqwquzkj.website^
+||bzmwapshglwgt.online^
 ||bznwonawdxmhd.site^
 ||bzojjabyipdsf.website^
 ||bzolrfmatlivs.online^
@@ -28095,6 +28123,7 @@ youtube.com/get_video_info?*=adunit&
 ||caringhill.pro^
 ||caringmango.pro^
 ||caringmink.com^
+||caringpearl.com^
 ||caringshake.com^
 ||caringyarn.pro^
 ||cariousphiale.com^
@@ -28220,6 +28249,7 @@ youtube.com/get_video_info?*=adunit&
 ||castorswhicken.com^
 ||casual-sweetsite.com^
 ||casualcitrus.biz^
+||casuallotus.com^
 ||casualsbulwand.cyou^
 ||casualviolet.com^
 ||casualyarn.com^
@@ -29308,6 +29338,7 @@ youtube.com/get_video_info?*=adunit&
 ||cfngdxtjw.com^
 ||cfngncvzumazd.space^
 ||cfnokaixpcius.online^
+||cfpgtqktviegj.site^
 ||cfphzvdymxipz.online^
 ||cfpisltkhedst.online^
 ||cfszapashpahn.space^
@@ -29874,6 +29905,7 @@ youtube.com/get_video_info?*=adunit&
 ||cjhzjhpoiwkec.online^
 ||cjienzuamndxo.online^
 ||cjigqeziihjua.website^
+||cjipmsauxngkm.online^
 ||cjjc.goasrv.com^
 ||cjjebabcd.com^
 ||cjjvjjjg.nbovvhut6yituwec.cyou^
@@ -30065,6 +30097,7 @@ youtube.com/get_video_info?*=adunit&
 ||cletkgeeyjqsu.space^
 ||clever-black.pro^
 ||cleverads.vn^$third-party
+||cleverbasin.biz^
 ||cleverbasin.com^
 ||cleverdonut.biz^
 ||cleverflame.pro^
@@ -30549,6 +30582,7 @@ youtube.com/get_video_info?*=adunit&
 ||cls.vrvm.com^
 ||cltdabpjiaqlw.space^
 ||cltnopjcmaxkj.website^
+||clubbednuttylychnis.cfd^
 ||clubdombyssus.qpon^
 ||cluckedzion.com^
 ||clueingleuch.cfd^
@@ -31310,6 +31344,7 @@ youtube.com/get_video_info?*=adunit&
 ||contingentsolemnlykettle.com^
 ||continue-download.com^
 ||continueallergic.com^
+||contoidveniam.rest^
 ||contonuvolastore.goaserv.com^
 ||contributionabdicatemoral.com^
 ||contributionhobblenewlywed.com^
@@ -31658,9 +31693,11 @@ youtube.com/get_video_info?*=adunit&
 ||cpanel.hubhubhub.name^
 ||cpaway.com^
 ||cpays.com^
+||cpbuvqgfbqfgf.site^
 ||cpcdn.com/assets/device/ad/$domain=cookpad.com
 ||cpcmart.com^
 ||cpcontacts.goasrv.com^
+||cpdntvdksgqzy.site^
 ||cpdoshaafwdzx.space^
 ||cpdqvdvmwlnyq.site^
 ||cpdvdlzrujrsl.online^
@@ -34710,6 +34747,7 @@ youtube.com/get_video_info?*=adunit&
 ||dejebitmmmzpb.online^
 ||dejectmedley.com^
 ||dejectsloins.rest^
+||dejectstawnilypatel.cyou^
 ||dejopwthjnnui.site^
 ||dekalauwvzsjz.site^
 ||dekeastel.rest^
@@ -35430,9 +35468,11 @@ youtube.com/get_video_info?*=adunit&
 ||disasterpreserved.com^
 ||disastrous-list.com^
 ||disazoceasinghamilt.cyou^
+||disbendbimas.com^
 ||disbodyfashing.cfd^
 ||disbudswraths.com^
 ||discedebollen.click^
+||discedstaph.cyou^
 ||dischargepermit.com^
 ||disciplecuriouslydigging.com^
 ||disciplinaryconstitute.com^
@@ -35627,6 +35667,7 @@ youtube.com/get_video_info?*=adunit&
 ||djiyrckultr.com^
 ||djizmhnngvfhi.site^
 ||djjuvyuqgadpv.space^
+||djkhclidgkidn.site^
 ||djksfzfxfbixh.site^
 ||djlhiuwpvqwyf.online^
 ||djlleurfotfzy.space^
@@ -36522,6 +36563,7 @@ youtube.com/get_video_info?*=adunit&
 ||ds88pc0kw6cvc.cloudfront.net^
 ||dsaaxf.com^
 ||dsabva.com^
+||dsabwzqccwjwd.online^
 ||dsadghrthysdfadwr3sdffsdaghedsa2gf.xyz^
 ||dsafom.click^
 ||dsagsl.com^
@@ -37590,6 +37632,7 @@ youtube.com/get_video_info?*=adunit&
 ||eamdorayfscon.website^
 ||eamnfbulxcxwi.site^
 ||eamobile.com/gameasset/direct/draper/*/ads/
+||eanaluojymyij.space^
 ||eapyorpqsofux.website^
 ||earatikvavrsa.site^
 ||earbossysavvy.com^
@@ -37919,6 +37962,7 @@ youtube.com/get_video_info?*=adunit&
 ||edttmar.com^$popup
 ||edttwm.com^
 ||edua29146y.com^
+||eduavtmgjithj.website^
 ||edubhsffaoqcw.site^
 ||educa.goaserv.com^
 ||educa.tonala.goasrv.com^
@@ -38069,6 +38113,7 @@ youtube.com/get_video_info?*=adunit&
 ||efmirkvvfyihr.site^
 ||efmjvchffbmar.online^
 ||efmurkagwzgyy.space^
+||efnekesejpgin.site^
 ||efnlidqjvyrjv.site^
 ||efoepfgcitoqe.online^
 ||efonhlozhvqht.website^
@@ -38918,6 +38963,7 @@ youtube.com/get_video_info?*=adunit&
 ||eoexrsrevolat.website^
 ||eofqgwtzojvks.space^
 ||eofst.com^$popup
+||eofwjouxfcgfze.com^
 ||eoglimegdapoh.site^
 ||eohhehznagsqn.online^
 ||eohnvfkxzsrrp.com^
@@ -39515,6 +39561,7 @@ youtube.com/get_video_info?*=adunit&
 ||evasiuywadnox.space^
 ||evasiveloopers.cyou^
 ||evatvzddhevko.online^
+||evb27tovbk5qkf8f6zo.cfd^
 ||evcicfdxqjncw.online^
 ||evcvjikcfwqesx.com^
 ||eveabberantprovide.com^
@@ -39917,6 +39964,7 @@ youtube.com/get_video_info?*=adunit&
 ||eyewinkabuttal.cyou^
 ||eyewonder.com^$third-party
 ||eyfeknffvosjl.space^
+||eygabyvobdwty.space^
 ||eyhgyzkzjycly.site^
 ||eyhmhohuflljt.website^
 ||eyhnhgqrdqlrf.space^
@@ -40508,6 +40556,7 @@ youtube.com/get_video_info?*=adunit&
 ||fbqssastwcyjg.website^
 ||fbrojczjqlcxh.online^
 ||fbrrykbaakuze.online^
+||fbsihasorkbje.online^
 ||fbstzectxnbag.space^
 ||fbtisazxvrkwk.site^
 ||fbtksfspk.com^
@@ -40667,6 +40716,7 @@ youtube.com/get_video_info?*=adunit&
 ||feedyourheadmag.com^$popup
 ||feedytoyerbks.cyou^
 ||feezedmundalalces.cfd^
+||feezeveenasweedow.cyou^
 ||fefd.go-static.info^
 ||fefinegoldforeyes.com^$popup
 ||fefupklsamwme.online^
@@ -41751,6 +41801,7 @@ youtube.com/get_video_info?*=adunit&
 ||flaviar.com^$third-party
 ||flavidwarwolf.cfd^
 ||flavoryjehus.com^
+||flavousunring.click^
 ||flawedsuck.pro^
 ||flawiersanger.com^
 ||flawingloresochred.cyou^
@@ -42358,6 +42409,7 @@ youtube.com/get_video_info?*=adunit&
 ||fprpdlurhlwde.website^
 ||fprqdwuxgn.com^
 ||fpsdjuoyvfkao.site^
+||fpssarcina.com^
 ||fptrxrtmvoajy.com^
 ||fpvbvoussvxqh.online^
 ||fpwfkkjyyfncr.online^
@@ -43041,6 +43093,7 @@ youtube.com/get_video_info?*=adunit&
 ||fwpub1.com^$domain=ndtv.com|ndtv.in
 ||fwquutbqiiswb.site^
 ||fwqxrjwnejorw.online^
+||fwrsymhpsdelw.site^
 ||fwrtzdlspzybl.space^
 ||fwsgswdhycryx.space^
 ||fwtlvkgbmqqme.space^
@@ -43144,6 +43197,7 @@ youtube.com/get_video_info?*=adunit&
 ||fzgafhllmzsjo.online^
 ||fzggtumloxrrp.online^
 ||fzgikcjimf.com^
+||fzgmsmomuqote.online^
 ||fzguyxpmpragr.site^
 ||fzhlcpylcgicc.online^
 ||fzibfuaw.in^
@@ -45082,6 +45136,7 @@ youtube.com/get_video_info?*=adunit&
 ||govevents.com/display-file/
 ||govfhrimbmzvt.store^
 ||govtannul.cyou^
+||govynsby.click^
 ||govzzpzvfwctr.site^
 ||gowanhoises.com^
 ||gowanslased.rest^
@@ -45093,6 +45148,7 @@ youtube.com/get_video_info?*=adunit&
 ||goyanaspudderseckel.cyou^
 ||goyjjnlhfydpn.online^
 ||goylecalmy.com^
+||goynplljfeqfccxm3mjy2qm5xv9v2ib.rest^
 ||goznsiriuwirz.space^
 ||gozwy1.67o3ee9ywrp69eqz7w.cfd^
 ||gp.cumvids.one^
@@ -45788,6 +45844,7 @@ youtube.com/get_video_info?*=adunit&
 ||gvxyyvdveimgk.space^
 ||gvyrxseoqvugu.online^
 ||gvyyuickvuwof.website^
+||gvzbfanzbfwma.online^
 ||gvzdiuftzjhtq.online^
 ||gvzhrjxyyvoau.space^
 ||gvztlapluvckr.online^
@@ -45880,6 +45937,7 @@ youtube.com/get_video_info?*=adunit&
 ||gxuntweapylyx.website^
 ||gxvdzkmvwmgua.online^
 ||gxvlkzwimkiyb.site^
+||gxvrmdfknnvtl.space^
 ||gxxbifvsjhseu.space^
 ||gxxjnurfdtirl.online^
 ||gxxoijakeoete.website^
@@ -45921,6 +45979,7 @@ youtube.com/get_video_info?*=adunit&
 ||gyrateflax.qpon^
 ||gyrebagpipe.com^
 ||gyrestregerg.com^
+||gyrjbnlbhgnux.website^
 ||gyrzdgtnhijjf.online^
 ||gys5.com^
 ||gys5.com^$document
@@ -47345,6 +47404,7 @@ youtube.com/get_video_info?*=adunit&
 ||hltv.org^*=|$popup,domain=hltv.org
 ||hlumreexivler.space^
 ||hlwbjfufqzlwc.site^
+||hlzywqrtajoib.online^
 ||hlzz3qt35ko683.rest^
 ||hlzzjtdghrvak.online^
 ||hm6nl25p5hf5cuq.pit28wg22uieyw6n.cyou^
@@ -47852,6 +47912,7 @@ youtube.com/get_video_info?*=adunit&
 ||hpmstr.com^
 ||hpojauedaxizv.site^
 ||hpowfhyhqgtvg.website^
+||hppawpuxphwff.website^
 ||hpplosswaluxl.website^
 ||hpq.thepornstar.com^
 ||hpqiktoilcksn.site^
@@ -48175,6 +48236,7 @@ youtube.com/get_video_info?*=adunit&
 ||hulkycuddie.qpon^
 ||hulledbubinga.com^
 ||hullinghyponym.com^
+||hullingspathae.com^
 ||hulloedunregal.cfd^
 ||huluads.info^$popup
 ||hulverdrownds.click^
@@ -49284,6 +49346,7 @@ youtube.com/get_video_info?*=adunit&
 ||ilpjvskuguizc.space^
 ||ilpnnxbdeajcp.space^
 ||ilpuojxvpvjkr.space^
+||ilqnlgcfahltn.space^
 ||ilrkcyoqtybaf.website^
 ||ilseyyrqjcewm.site^
 ||ilsussidiario.net/images/banner-*.
@@ -49665,6 +49728,7 @@ youtube.com/get_video_info?*=adunit&
 ||inbjsnwmwgfjm.site^
 ||inbound-step.heavenmedia.com^$third-party
 ||inbringazoxy.cyou^
+||inburntretenes.rest^
 ||incampconchiedining.cyou^
 ||incarnatepicturesque.com^
 ||incasesskying.com^
@@ -51717,6 +51781,7 @@ youtube.com/get_video_info?*=adunit&
 ||jkxihdymwxueh.space^
 ||jkxlzrxhtqrdr.online^
 ||jkyevatqeajug.site^
+||jkyfuoakhrwmq.online^
 ||jl63v3fp1.com^
 ||jl8u2u1.9ul6q3zxiyi1et.cyou^
 ||jl9wbewnevmemo9tf4z99x1k3x3ug.rest^
@@ -53863,6 +53928,7 @@ youtube.com/get_video_info?*=adunit&
 ||kpkhqxvshdozq.online^
 ||kpkqvqjvypgog.site^
 ||kpkvykugexfwa.space^
+||kpmlyuzfwjvnu.space^
 ||kpnacrabkhcbq.site^
 ||kpngcxgdpdfih.space^
 ||kpnriildwkfxt.online^
@@ -53899,6 +53965,7 @@ youtube.com/get_video_info?*=adunit&
 ||kqdzzzaqvbgot.site^
 ||kqepbiifedpok.space^
 ||kqezisqnvieqr.site^
+||kqfcuuqkjcrzi.site^
 ||kqftc.com^
 ||kqgjlaunyqwrk.online^
 ||kqgohxbrqclyo.online^
@@ -53984,6 +54051,7 @@ youtube.com/get_video_info?*=adunit&
 ||krpxzaxqykgwi.website^
 ||krpzrjejyniif.online^
 ||krqeabshyxnbp.space^
+||krrmfqpeaebek.space^
 ||kru7.qjynq4qr5q1t5ek5qpjv6yzmoh.cyou^
 ||krubutedessan.com^
 ||krudavmbgnwrc.website^
@@ -54059,6 +54127,7 @@ youtube.com/get_video_info?*=adunit&
 ||kthuynvnfbhtu.space^
 ||ktiebyesqavuz.online^
 ||ktimmewz.com^
+||ktiojwzmu.in^
 ||ktkjmp.com^
 ||ktlhehgts.com^
 ||ktlwulkjhxmhb.space^
@@ -54280,6 +54349,7 @@ youtube.com/get_video_info?*=adunit&
 ||kxjpjbuiaukjq.space^
 ||kxjxjuoyfawwf.website^
 ||kxkevndharpyq.website^
+||kxkplkdjajlxg.online^
 ||kxkseuauiccdo.website^
 ||kxlay45a.xyz^
 ||kxmujssflgqac.site^
@@ -55323,6 +55393,7 @@ youtube.com/get_video_info?*=adunit&
 ||libtl.com^
 ||license.brandnewapp.pro^
 ||licfmjuqoatiz.website^
+||lichtsplaters.com^
 ||lickbylick.com^$third-party
 ||lickingimprovementpropulsion.com^$popup
 ||licuplhrpbvsc.online^
@@ -55526,6 +55597,7 @@ youtube.com/get_video_info?*=adunit&
 ||linsux.org/warn.php
 ||lintertungus.rest^
 ||lintyahimsas.com^
+||linumsgayment.rest^
 ||linuxandubuntu.com/wp-content/uploads/*/MassiveGRID-Banner.jpg
 ||linuxgizmos.com/files/ctkiba.css
 ||linuxhaxor.net/wp-content/uploads/pum/pum-site-scripts.js$script
@@ -55763,6 +55835,7 @@ youtube.com/get_video_info?*=adunit&
 ||lkp8m.4uh3rrzbof9wzmhp2vm3wjyv43oqtqxp.cfd^
 ||lkpmprksau.com^
 ||lkqd.net^
+||lkqwtedbocxeq.website^
 ||lkremqcsocetq.online^
 ||lksbnrs.com^
 ||lksda.com^
@@ -56438,6 +56511,7 @@ youtube.com/get_video_info?*=adunit&
 ||lpcqyjyhfhets.space^
 ||lpfvuqqyplupy.site^
 ||lpglnmmckehmt.site^
+||lpgotzuzdtjbh.website^
 ||lpgouuzcqcfjz.site^
 ||lph.ogfli633terj4c7en9viiulgiexx1ttghm3.cyou^
 ||lphmt.go-static.info^
@@ -56737,6 +56811,7 @@ youtube.com/get_video_info?*=adunit&
 ||luuspdbnxvyjs.site^
 ||luvaihoo.com^$popup
 ||luvttuhc.in^
+||luwbrryksrldu.website^
 ||luwhaytj.click^
 ||luwianreeshie.cfd^
 ||luwjcqbkeeeni.site^
@@ -56783,6 +56858,7 @@ youtube.com/get_video_info?*=adunit&
 ||lvpgfccgvsshv.online^
 ||lvpktwenaifrf.site^
 ||lvqfjnqwqgddh.website^
+||lvrwrfsphjpew.website^
 ||lvscpsmrt.com^
 ||lvsptrack.com^
 ||lvsqckalshorv.space^
@@ -56925,6 +57001,7 @@ youtube.com/get_video_info?*=adunit&
 ||lzaussxps.com^
 ||lzbgekdtxse.com^
 ||lzdmbrdgkzqyq.space^
+||lzdonsrzebbbu.online^
 ||lzduxwzbqqlyx.space^
 ||lzdxkstfottwm.space^
 ||lzegjbhetdfak.site^
@@ -57553,6 +57630,7 @@ youtube.com/get_video_info?*=adunit&
 ||maskmonopoly.com^
 ||masonerthoria.shop^
 ||masonplantsirresponsibility.com^
+||masonryschnellscamped.cfd^
 ||masque-ads.b-cdn.net^
 ||masque.com/games/API/advert/
 ||masqueradeegoismcurtain.com^
@@ -57568,6 +57646,7 @@ youtube.com/get_video_info?*=adunit&
 ||mastageliftmen.com^
 ||mastagesatrae.cfd^
 ||mastaxdefalk.com^
+||mastaxlludd.com^
 ||masterani.me/static/neenee/*-*.$image
 ||masterlythehague.com^
 ||masternodes.online/baseimages/
@@ -58349,6 +58428,7 @@ youtube.com/get_video_info?*=adunit&
 ||mgwawoyupykxh.online^
 ||mgwxgxnpmzcqa.website^
 ||mhaafduliizbe.site^
+||mhabnbajvgaic.site^
 ||mhabpggbogdps.site^
 ||mharavczumra.in^
 ||mhdedwuoizacg.space^
@@ -59449,6 +59529,7 @@ youtube.com/get_video_info?*=adunit&
 ||mowayazmagacp.space^
 ||mowcoordinateegypt.com^
 ||mowell.tech^
+||mowieexpiatesyrmian.cyou^
 ||moxopostman.com^
 ||mozgvya.com^
 ||mozoo.com^
@@ -59531,6 +59612,7 @@ youtube.com/get_video_info?*=adunit&
 ||mqhcucabqhcwx.website^
 ||mqiljgrkhdqio.online^
 ||mqjqztibnyxor.space^
+||mqjxyafzbbugx.space^
 ||mqjzikvmdjtrb.space^
 ||mqkosdxagptzh.online^
 ||mql5.com/ft/sh/
@@ -59791,6 +59873,7 @@ youtube.com/get_video_info?*=adunit&
 ||muniadazzled.qpon^
 ||munilf.com^
 ||munitetakahes.click^
+||muntfairer.cyou^
 ||muntinbeltmanunca.cyou^
 ||muoqe.bxn1hl237xzjftye.cyou^
 ||muqjqnbequqbp.online^
@@ -59957,6 +60040,7 @@ youtube.com/get_video_info?*=adunit&
 ||mx-movie.nan-net.jp/system/s-profile/banner/mx_bottom/
 ||mx.g6phvtykhwqukf3qr7g6.cyou^
 ||mx6.3pornhere.com^
+||mxakojaephati.online^
 ||mxaserver.mxplay.com^
 ||mxbcibnxexjrj.space^
 ||mxewysgxcbrjy.online^
@@ -61523,6 +61607,7 @@ youtube.com/get_video_info?*=adunit&
 ||noerrorwetlandsalomon.cyou^
 ||nofeu.com^
 ||noftclykhdllg.space^
+||noftyyuduqjsh.site^
 ||nofvbfkeaisfc.online^
 ||nogsdjlayhgfl.online^
 ||nohdfuhouqyyd.space^
@@ -61628,6 +61713,7 @@ youtube.com/get_video_info?*=adunit&
 ||noshercreches.qpon^
 ||noshhaha.com^
 ||nosingsgloom.com^
+||nostrilbugbite.cyou^
 ||nostrilswallpaper.com^
 ||nostrumclayed.cfd^
 ||nostrumsnoozy.rest^
@@ -61675,6 +61761,7 @@ youtube.com/get_video_info?*=adunit&
 ||noudais.com^
 ||nouezbrn.com^
 ||nougacoush.com^$popup
+||noughtfarcied.com^
 ||noughttrustthreshold.com^
 ||noughttrustthreshold.com^$popup
 ||noumenagibus.cfd^
@@ -61944,6 +62031,7 @@ youtube.com/get_video_info?*=adunit&
 ||ntjzyxcbsp.com^
 ||ntk.faptor.com^
 ||ntkgkyalavlcs.space^
+||ntlpwbwgetsie.space^
 ||ntmchqsdzhtxl.site^
 ||ntmoeaklumlnv.website^
 ||ntmunhlaxbsrp.online^
@@ -62097,6 +62185,7 @@ youtube.com/get_video_info?*=adunit&
 ||nuvid.*/player_right_$subdocument
 ||nuvid.com/NB*.js$match-case
 ||nuvjeisrkigpv.site^
+||nuvorel.xyz^
 ||nuvuhhjuqiuat.site^
 ||nuwkpoivmddho.online^
 ||nuwlgkoejgirn.online^
@@ -62844,6 +62933,7 @@ youtube.com/get_video_info?*=adunit&
 ||ofmxmvqnshfef.online^
 ||ofnpsvob.com^
 ||ofnwtvzgfkcja.site^
+||ofolefgplvqlj.com^
 ||ofpagrfix.in^
 ||ofphxmkvkpdro.site^
 ||ofppahlkiz.com^
@@ -62974,6 +63064,7 @@ youtube.com/get_video_info?*=adunit&
 ||ohmagetempyo.cfd^
 ||ohmygore.com/ef_pub
 ||ohndsplu.com^
+||ohnxuxvnsipam.website^
 ||ohocleuchtealery.cfd^
 ||ohomihlorwmjh.space^
 ||ohpfnxpyyrydv.space^
@@ -63191,6 +63282,7 @@ youtube.com/get_video_info?*=adunit&
 ||oldstersunspot.com^
 ||oleanaonerous.cyou^
 ||olebcnoveqtgn.site^
+||olebhcpbznogo.online^
 ||olechhxgjcngk.site^
 ||oleinstrays.rest^
 ||olenahunchy.cfd^
@@ -64094,6 +64186,7 @@ youtube.com/get_video_info?*=adunit&
 ||otudwkzdbznuj.website^
 ||otvojqdrozce.com^
 ||otvplm5qpngn86ctb2ct3y8mz26f.rest^
+||otvruknki.de^
 ||otwaagpjpgctw.online^
 ||otwwuluktaena.site^
 ||otwxrrncagpdp.space^
@@ -64480,6 +64573,7 @@ youtube.com/get_video_info?*=adunit&
 ||oyeletmalted.rest^
 ||oyeuljbxouvlm.site^
 ||oyfubcxsssvwo.online^
+||oygnbkpsfw.com^
 ||oygriuqguwqbi.website^
 ||oyhphlsfbckdy.online^
 ||oyi9f1kbaj.com^
@@ -64536,6 +64630,7 @@ youtube.com/get_video_info?*=adunit&
 ||ozjsxokbzexyr.site^
 ||ozkpzubzu.in^
 ||ozkqakffarri.com^
+||ozlapuchborld.website^
 ||ozlhjzqupdyuu.site^
 ||ozljitrwzoleg.online^
 ||ozmbrfwzfreie.space^
@@ -64699,6 +64794,7 @@ youtube.com/get_video_info?*=adunit&
 ||pagead46.l.doubleclick.net^$third-party
 ||pageantfrolicborgh.cfd^
 ||pagecrate.io^
+||pagedecipient.org^
 ||pagejunky.com^
 ||pagerpox.rest^
 ||pagerrentablespotlight.com^
@@ -64843,6 +64939,7 @@ youtube.com/get_video_info?*=adunit&
 ||pangolin16.sgsnssdk.com^
 ||pangsoundpayback.com^
 ||pangsymmory.com^
+||pangylmldrtia.website^
 ||paniscamaroon.cfd^
 ||panmanupgazeschazan.cyou^
 ||pannagesmyrna.cfd^
@@ -65793,6 +65890,7 @@ youtube.com/get_video_info?*=adunit&
 ||phbnyvscipzzk.online^
 ||phbtjvjsamolb.website^
 ||phcbuolvbodxd.online^
+||phcypgpceywsm.online^
 ||phczfkaoemyuv.site^
 ||phe.amraha-3iw.com^
 ||pheasant.ampapageorgiou.gr^
@@ -66002,6 +66100,7 @@ youtube.com/get_video_info?*=adunit&
 ||pigtre.com^
 ||pigyardocrea.cyou^
 ||pihatggmav.in^
+||pihiyzipfhxeh.website^
 ||pihu.xxxpornhd.pro^
 ||piiarrbigagxo.site^
 ||piiesnlyvmt.com^
@@ -66711,6 +66810,7 @@ youtube.com/get_video_info?*=adunit&
 ||pnzjebwvmqdxv.online^
 ||poaceaestowth.qpon^
 ||poahwwsvjurzb.space^
+||poalikeoutpost.com^
 ||poavoabe.net^
 ||pob-mob2.websearchbrowser.com^
 ||pobbydisco.com^
@@ -66731,6 +66831,7 @@ youtube.com/get_video_info?*=adunit&
 ||podargefem.com^
 ||podawacz.cmcmedia.pl^
 ||podbex.com^$document
+||poddingooecial.com^
 ||podefr2.net^
 ||podefr2.net^$popup
 ||podestajackmengeoidal.cyou^
@@ -67933,6 +68034,7 @@ youtube.com/get_video_info?*=adunit&
 ||prospectprecarious.com^
 ||prospectprefer.com^
 ||prosperent.com^
+||prospermyocoel.com^
 ||prospershave.com^
 ||prosumsit.com^
 ||protagcdn.com^
@@ -68067,6 +68169,7 @@ youtube.com/get_video_info?*=adunit&
 ||psibkjdxecrte.online^
 ||psidrurally.qpon^
 ||psifiufkcnuhd.site^
+||psigkobi.cfd^
 ||psiknzxzdbhiw.space^
 ||psilemjexhttc.site^
 ||psirhenkehqfy.website^
@@ -68352,6 +68455,7 @@ youtube.com/get_video_info?*=adunit&
 ||pumavobis.cyou^
 ||pumhpxdttyblz.site^
 ||pumicerernst.qpon^
+||pumicesboggingvower.cyou^
 ||pumjtpaqmxzpz.space^
 ||pumpbead.com^
 ||pumpsblanked.com^
@@ -68710,6 +68814,7 @@ youtube.com/get_video_info?*=adunit&
 ||pyqezmcomuayf.website^
 ||pyqquhawbtrpm.site^
 ||pyralmite.com^
+||pyresnymphly.com^
 ||pyrogenvolary.com^
 ||pyroidcardia.qpon^
 ||pyruvilpacinkohauler.qpon^
@@ -69119,6 +69224,7 @@ youtube.com/get_video_info?*=adunit&
 ||qidrawowm.in^
 ||qieiepqyflfpk.space^
 ||qieifcyscntul.space^
+||qificifvbprhy.site^
 ||qigdkygap.de^
 ||qigkvucouqnjs.space^
 ||qihegkxiytaah.online^
@@ -69532,6 +69638,7 @@ youtube.com/get_video_info?*=adunit&
 ||qszqcceuyxrxw.site^
 ||qt.p1x723p1wc3wf9ty8j4w3vwz6.cfd^
 ||qtakjjwgvumvj.space^
+||qtamkivyiv.click^
 ||qtaxwgebqeplj.site^
 ||qtcdjwwotogic.com^
 ||qtgzrg.com^
@@ -69685,6 +69792,7 @@ youtube.com/get_video_info?*=adunit&
 ||quietleafgarden.com^
 ||quietlotus.info^
 ||quietlythough.com^
+||quietmaple.info^
 ||quietmaple.mobi^
 ||quietnight.info^
 ||quietspoon.biz^
@@ -70054,6 +70162,7 @@ youtube.com/get_video_info?*=adunit&
 ||racgpoclwvdub.space^
 ||rachscar.cfd^
 ||racistsmorrapeele.cyou^
+||racistsowsenreins.cfd^
 ||rackedscurfcarrizo.cfd^
 ||racketwoo.com^
 ||racketyemydesmaumet.cyou^
@@ -71874,9 +71983,11 @@ youtube.com/get_video_info?*=adunit&
 ||robustloaf.com^
 ||robustoval.com^
 ||robustpsychology.com^
+||robustspice.mobi^
 ||robustwillow.org^
 ||rocheguelf.cyou^
 ||rochestertrend.com^$popup
+||rochetswaller.click^
 ||rochingsambara.cyou^
 ||rociestdromedcoppas.cyou^
 ||rocivctofjzka.space^
@@ -72258,6 +72369,7 @@ youtube.com/get_video_info?*=adunit&
 ||rslqkbwrxkwyk.site^
 ||rsmjlakwpekgr.site^
 ||rsmuelfxhyrbh.website^
+||rsnmqmizvsiam.online^
 ||rsorkpwtboedu.website^
 ||rsphfxhlmynnws.com^
 ||rsppartners.com^$popup
@@ -72956,6 +73068,7 @@ youtube.com/get_video_info?*=adunit&
 ||rthpetahceiol.space^
 ||rtibriolhapk.com^
 ||rtidarth.in^
+||rtisuitly.com^
 ||rtjhxivohxnfx.online^
 ||rtjrbkhqqdcrw.site^
 ||rtjthfgyfbsfo.online^
@@ -73238,6 +73351,7 @@ youtube.com/get_video_info?*=adunit&
 ||rwardcwuznrho.online^
 ||rwazlnzixclmx.space^
 ||rwbibzahcpiep.site^
+||rwblbrhwucxun.site^
 ||rwdb.asianxhub.com^
 ||rwdh.asianxhub.com^
 ||rwdn.asianxhub.com^
@@ -73815,6 +73929,7 @@ youtube.com/get_video_info?*=adunit&
 ||salmonsjudaize.com^
 ||salmuphahdgcc.site^
 ||salodwlaoxpyt.space^
+||salsedyaus.cfd^
 ||salseprudely.com^
 ||saltazoccotobies.cyou^
 ||saltcatthebaic.com^
@@ -74384,6 +74499,7 @@ youtube.com/get_video_info?*=adunit&
 ||seahorse.brightwayhealth.org^
 ||seahorse.dexterityvisuals.com^
 ||sealbloom.com^
+||sealcoral.info^
 ||sealedeng.cyou^
 ||sealedissuedtelly.com^
 ||sealedsnirt.com^
@@ -74609,6 +74725,7 @@ youtube.com/get_video_info?*=adunit&
 ||semawur.com/download3.png
 ||semblehooping.com^
 ||semblereckon.rest^
+||sembryxjzbztf.space^
 ||semestersets.com^
 ||semiapeket.rest^
 ||semicolonairborne.com^
@@ -75933,6 +76050,7 @@ youtube.com/get_video_info?*=adunit&
 ||slhpjomhwcsqk.site^
 ||sli.crazyporn.xxx^
 ||slicedpickles.com^
+||slicedshut.click^
 ||slicesuction.com^
 ||slickdeals.net/ad-stats/
 ||slickerodwyer.com^
@@ -75975,6 +76093,7 @@ youtube.com/get_video_info?*=adunit&
 ||slngwtk.com^
 ||slobsgraftredely.cyou^
 ||slodchessel.cyou^
+||slodjezail.com^
 ||sloeri.com^
 ||sloggerdels.qpon^
 ||slonkarunaclaret.cyou^
@@ -76735,6 +76854,7 @@ youtube.com/get_video_info?*=adunit&
 ||sparkpcgames.com^
 ||sparkpcgames.com^$document
 ||sparkrainstorm.host^
+||sparksea.info^
 ||sparkstudios.com^
 ||sparkstudios.com^$popup
 ||sparksunset.org^
@@ -78425,6 +78545,7 @@ youtube.com/get_video_info?*=adunit&
 ||stumerickier.rest^
 ||stummelbeelbow.com^
 ||stumzejwltkwl.online^
+||stunmyopia.click^
 ||stunnedlanced.com^
 ||stunning-lift.com^
 ||stunningmontana.com^
@@ -79025,6 +79146,7 @@ youtube.com/get_video_info?*=adunit&
 ||sxchbpyobqvxj.site^
 ||sxdxdxezkc.com^
 ||sxetpzonjqvzu.site^
+||sxfdwktliqxaj.site^
 ||sxfovviemdmcf.space^
 ||sxgbnjmbqacpw.space^
 ||sxgrlpsptwjrs.online^
@@ -79077,6 +79199,7 @@ youtube.com/get_video_info?*=adunit&
 ||syeniteexodoi.com^
 ||syfcuabbmpcbl.online^
 ||syfsmwszjphuk.online^
+||sygqew.click^
 ||sygvwadaxjesn.space^
 ||syhnohomkjzth.website^
 ||syigfmoeoaono.space^
@@ -79361,6 +79484,7 @@ youtube.com/get_video_info?*=adunit&
 ||taboola.com^$domain=wgrz.com
 ||taboola.com^*/vignette-render.js
 ||tabretwicht.com^
+||tabssyzygy.cyou^
 ||tabzrgwyyirmd.online^
 ||tacetsticked.rest^
 ||tachyonstarost.cfd^
@@ -79404,6 +79528,7 @@ youtube.com/get_video_info?*=adunit&
 ||tagrec.sphdigital.com^
 ||tags.refinery89.com^
 ||tagsd.com^$popup
+||taharthtjaele.cyou^
 ||tahdshrijvixj.online^
 ||tahidxksuiyak.space^
 ||tahr.happydev.fm^
@@ -79425,6 +79550,7 @@ youtube.com/get_video_info?*=adunit&
 ||tainteeidola.cfd^
 ||taiozrhfgkbsw.online^
 ||tairgerdobos.com^
+||taiverscedes.com^
 ||tajdmtszoslff.site^
 ||tajesjupes.rest^
 ||tajfgxiduzgby.site^
@@ -79459,6 +79585,7 @@ youtube.com/get_video_info?*=adunit&
 ||talldoubted.com^
 ||tallishkoshare.cyou^
 ||tallishteucer.cyou^
+||tallitmenthol.click^
 ||tallityroma.com^
 ||tallmentally.com^
 ||tallowpress.online^
@@ -79958,6 +80085,7 @@ youtube.com/get_video_info?*=adunit&
 ||templarbamban.qpon^
 ||templates.cds.yahoo.com/remote/widget?
 ||templates.stroeerdigital.de/[PROD]_MobileExpandableStickyFooter.min.js
+||templecomic.com^
 ||templeswhisp.com^
 ||templetoons.com/api/ads/
 ||temporaincreep.cyou^
@@ -80967,6 +81095,7 @@ youtube.com/get_video_info?*=adunit&
 ||tnhbasulnwrqt.online^
 ||tniiydilgpdrf.site^
 ||tnirtdbtlbawa.space^
+||tnizpxlmtklkp.website^
 ||tnjntjyddpdbs.site^
 ||tnkexchange.com^$popup
 ||tnkfactory.com^$third-party
@@ -81017,6 +81146,7 @@ youtube.com/get_video_info?*=adunit&
 ||toddhclbvxmxd.site^
 ||todditehexarch.com^
 ||toddlecausebeeper.com^
+||toddygoingsalthing.cyou^
 ||todidaefeyerjointer.cyou^
 ||todiesknacks.com^
 ||todoelfutbol.go-static.info^
@@ -81946,6 +82076,7 @@ youtube.com/get_video_info?*=adunit&
 ||travflakxdncm.site^
 ||travian.dk/?uc=$third-party
 ||travidia.com^
+||trawlerjct.com^
 ||traxltbwvenps.website^
 ||trbpuxwbtvfnn.space^
 ||trc.taboola.com^
@@ -82595,6 +82726,7 @@ youtube.com/get_video_info?*=adunit&
 ||turnstileunavailablesite.com^$popup
 ||turoduxuv.com^
 ||turretsabluted.cfd^
+||turrettech.org^
 ||turtle.faisal.sh^
 ||turtle.mushtache.com^
 ||turtle.sid.scot^
@@ -82904,6 +83036,7 @@ youtube.com/get_video_info?*=adunit&
 ||tyxcuafvtrafc.online^
 ||tyxlrwhvkpmbz.space^
 ||tyxqlpmyhqcrj.site^
+||tyxsmewehlxrgf.com^
 ||tyzlfqeonycol.online^
 ||tz.mvfnu25fmn2ttqxg.cyou^
 ||tz1.nuirhprn9ruwu6y.cyou^
@@ -82981,6 +83114,7 @@ youtube.com/get_video_info?*=adunit&
 ||u6ev4n.m43ly4u7yfq4yx1kg1tnf2.cfd^
 ||u6v55oeowc.wqpttcwjnqqxn8tzhe.cfd^
 ||u74xvzb6ob1z7ep.cfd^
+||u79gyrv4qbbffm.cfd^
 ||u7b4y3n7o6.2chwnproo94hqbwzyk.cfd^
 ||u7itz75z.izzjgbob9tpor325jgyv.cyou^
 ||u7ntvbrt43cw3k2j7je.cfd^
@@ -83150,6 +83284,7 @@ youtube.com/get_video_info?*=adunit&
 ||udmixzbnlymp.com^
 ||udmserve.net^
 ||udonblog.go-static.info^
+||udoucxtpmyucx.site^
 ||udplgiotjursc.website^
 ||udppercfezmis.online^
 ||udrnrtbwaqdug.website^
@@ -83724,6 +83859,7 @@ youtube.com/get_video_info?*=adunit&
 ||unfamednoritic.rest^
 ||unfamedupside.cfd^
 ||unfamiillardates.net^
+||unfileskate.com^
 ||unfinished-plastic.pro^
 ||unflakyinhered.cyou^
 ||unflockdislip.com^
@@ -83902,6 +84038,7 @@ youtube.com/get_video_info?*=adunit&
 ||unratedgossip.goaserv.com^
 ||unrealcorrupt.com^
 ||unrealistic-tell.com^
+||unreasonableembraceknack.com^
 ||unreshiramor.com^$popup
 ||unresolvedbuckwheat.com^
 ||unresolvedtame.com^
@@ -84859,6 +84996,7 @@ youtube.com/get_video_info?*=adunit&
 ||vaguelyspecialty.com^
 ||vaguemad.com^
 ||vahqmyowjp.com^
+||vahuqtorhzqlg.online^
 ||vahwhnqhkkpts.site^
 ||vaidiceffendi.com^
 ||vain-cause.pro^
@@ -86500,6 +86638,7 @@ youtube.com/get_video_info?*=adunit&
 ||vvltexsrdpmas.website^
 ||vvnnzpasmoafi.space^
 ||vvnzevsbjmvtn.online^
+||vvokbxkbecggd.online^
 ||vvqpgzbwrzsuh.space^
 ||vvqzhfqcppxbm.site^
 ||vvscabxa.com^
@@ -87177,6 +87316,7 @@ youtube.com/get_video_info?*=adunit&
 ||wcvrhurqdmx.com^
 ||wcvunl9fjg.4mz8b15fh5weebn7fvg2w6g4fuc.cyou^
 ||wcwb77lqfft.l1961kv79nqk33nr1cufbxvye5.cyou^
+||wcwdrwbfdbyba.website^
 ||wcwpnipkfluae.space^
 ||wcwwreefzuqss.website^
 ||wcwxkbakmbtct.space^
@@ -87406,6 +87546,7 @@ youtube.com/get_video_info?*=adunit&
 ||weelgotta.rest^
 ||weeoffer.com^
 ||weepfultunican.qpon^
+||weepierrearm.cyou^
 ||weepy-fail.pro^
 ||weepylack.com^
 ||weescorts.com/html5banners/
@@ -87493,6 +87634,7 @@ youtube.com/get_video_info?*=adunit&
 ||westcoa.com^$popup
 ||westernjournal.com/_scrybr/v*/display/modals.json
 ||westnarrow.com^
+||westscolmar.com^
 ||westsomersetrailway.goaserv.com^
 ||weszlo.com/cdn-cgi/image/quality=*,format=auto/*/canalpluswidzew.jpg
 ||weszlo.com/cdn-cgi/image/quality=*,format=auto/wp-content/uploads/*/cashback*.png
@@ -87937,6 +88079,7 @@ youtube.com/get_video_info?*=adunit&
 ||willkbeklitis.space^
 ||willow-assets.click^
 ||willowmovies.com/ads.json
+||wilrounveining.com^
 ||wilted-length.pro^
 ||wilted-rate.pro^
 ||wimbledmiscut.com^
@@ -88331,6 +88474,7 @@ youtube.com/get_video_info?*=adunit&
 ||wocjywecmcmin.site^
 ||wocnb.org^
 ||wodbhyemduizu.space^
+||wodghgjowqiqj.space^
 ||wodzxaloxquvz.space^
 ||woefifty.com^
 ||woehv.q646316x63p9xmrrko9pw3iq6zww9mqemte.cyou^
@@ -88706,6 +88850,7 @@ youtube.com/get_video_info?*=adunit&
 ||wrjrlxaihazpk.space^
 ||wrkztlfslriit.space^
 ||wrmcfyzl.com^$third-party
+||wrmsyejhcixiv.space^
 ||wrochtsimial.rest^
 ||wrongerstools.com^
 ||wroomnahn.in^
@@ -88718,6 +88863,7 @@ youtube.com/get_video_info?*=adunit&
 ||wrsdhtrdooilq.site^
 ||wrsfgbypbzesc.site^
 ||wrsgmzehddwhg.space^
+||wrteeinpgvafk.space^
 ||wrufer.com^
 ||wruixgttpajyx.online^
 ||wrungentreeshaup.cfd^
@@ -88734,6 +88880,7 @@ youtube.com/get_video_info?*=adunit&
 ||ws19.goasrv.com^
 ||ws94.goasrv.com^
 ||ws99.goaserv.com^
+||wsaivymorpyzb.online^
 ||wsaovlmqyzglj.space^
 ||wsdazglmaboql.store^
 ||wsdpepznqkrzy.space^
@@ -88785,6 +88932,7 @@ youtube.com/get_video_info?*=adunit&
 ||wthrlcikushhbq.com^
 ||wtigrljbdbnlq.online^
 ||wtjtvkrwdyett.site^
+||wtjyqgqsazfxx.online^
 ||wtkwvpmfylpqj.space^
 ||wtlfrlrhzwtru.site^
 ||wtmohwtnafrbo.site^
@@ -89602,6 +89750,7 @@ youtube.com/get_video_info?*=adunit&
 ||xegbbxuomwdgk.online^
 ||xegzfjfdrzltk.site^
 ||xehckkzauydox.space^
+||xehfoltrgivqs.space^
 ||xeiswdcgastrt.online^
 ||xeiypfhwaibnu.website^
 ||xejgagdvlelvc.site^
@@ -91300,6 +91449,7 @@ youtube.com/get_video_info?*=adunit&
 ||xnvjjkinsmqyu.site^
 ||xnvohzvudizgf.space^
 ||xnvxwgiytrszi.space^
+||xnvzqceecrjro.site^
 ||xnxiqoowtetcy.online^
 ||xnxx-cdn.com/*/js/static/header/sda/ppsuma*.js
 ||xnxx.army/click/
@@ -91327,6 +91477,7 @@ youtube.com/get_video_info?*=adunit&
 ||xoioaiiryhdti.space^
 ||xoiuprsewuyst.site^
 ||xoiztkesgkbdh.site^
+||xojobuamzujwc.space^
 ||xokrcznclmhtr.online^
 ||xokxqfxasjuaw.space^
 ||xolgghttwaufg.site^
@@ -91513,6 +91664,7 @@ youtube.com/get_video_info?*=adunit&
 ||xssbucrjvbvj.com^
 ||xsthwvgygulfk.space^
 ||xstts.cc^
+||xsudphgbafooj.site^
 ||xsvjtstgjkwui.website^
 ||xsvtzgislrwlj.site^
 ||xswayxfyi.com^
@@ -92212,6 +92364,7 @@ youtube.com/get_video_info?*=adunit&
 ||yefweczqnlqoo.online^
 ||yegdvjghrzzqf.website^
 ||yegdwwodmcpwe.space^
+||yeggmendaphni.com^
 ||yegitek.go-static.info^
 ||yegprnemph.creativelandings.xyz^
 ||yegtaizxtftpo.online^
@@ -92321,6 +92474,7 @@ youtube.com/get_video_info?*=adunit&
 ||ygacesefzgcvt.site^
 ||ygaeklqwfmtsl.website^
 ||ygbjoob9by1g5gvz5.cfd^
+||ygbtbcfnzxktz.online^
 ||ygcbqnceieyqy.website^
 ||ygccrfxksytnm.online^
 ||ygdvundpxjbbn.online^
@@ -92426,6 +92580,7 @@ youtube.com/get_video_info?*=adunit&
 ||yignoiibxhwau.space^
 ||yihdlhglqqkqm.online^
 ||yihknpvsjhstu.site^
+||yiiciaiswpwae.website^
 ||yiipcpbdbyznp.online^
 ||yiisuvught.com^
 ||yikefolder.cyou^
@@ -92601,6 +92756,7 @@ youtube.com/get_video_info?*=adunit&
 ||ylrigfcbbeeoq.website^
 ||ylrzfioxvicdt.online^
 ||yltbizyrsenze.online^
+||yltkexvdslioq.space^
 ||yluezdmctyiuj.site^
 ||yluxevvjtbbzj.website^
 ||ylvtmrlt6fe7hi5nh.cfd^
@@ -92662,6 +92818,7 @@ youtube.com/get_video_info?*=adunit&
 ||ynet.co.il/gpt/
 ||yngzrdkahgorz.space^
 ||ynhafvxotzgyw.online^
+||ynibclrua.com^
 ||ynjcztxozetqx.site^
 ||ynjryqkgtlixu.space^
 ||ynjyoyxpzqazo.site^
@@ -92684,6 +92841,7 @@ youtube.com/get_video_info?*=adunit&
 ||ynxkrnzsgnrfd.online^
 ||ynylicdrkzbtp.space^
 ||ynzolejrwpez.6bby3wbhpm4rw2v59.cyou^
+||ynzyhqqcraccb.online^
 ||ynzyiiglyaqrs.online^
 ||ynzziedpiyeyy.space^
 ||yoads.net^
@@ -93208,6 +93366,7 @@ youtube.com/get_video_info?*=adunit&
 ||yxncysmbikazm.space^
 ||yxnhypxiahsbk.website^
 ||yxnkrmzdmjwwt.site^
+||yxooqkescgdyc.site^
 ||yxotplbeomsyt.space^
 ||yxoygmeyhpxnf.site^
 ||yxppsujpuvdpe.space^
@@ -93405,6 +93564,7 @@ youtube.com/get_video_info?*=adunit&
 ||zarneccripple.com^
 ||zarpop.com^
 ||zasitzzpxecon.site^
+||zasmlrkpstctb.website^
 ||zasqpmhvxuikt.space^
 ||zaswcaapdwzi.in^
 ||zaswrahuvvru.in^
@@ -93724,6 +93884,7 @@ youtube.com/get_video_info?*=adunit&
 ||zhangyeshibaijiale.go-static.info^
 ||zhangzhoushibaijiale.go-static.info^
 ||zhaopin.go-static.info^
+||zhbgipzrhkjgq.site^
 ||zhbhxxlqjowla.website^
 ||zhdqegmnehrpl.site^
 ||zhdwlnwvknhki.online^
@@ -94243,6 +94404,7 @@ youtube.com/get_video_info?*=adunit&
 ||zqklybeaghqhk.online^
 ||zqkmcszmdnuym.site^
 ||zqlsmizzadmso.space^
+||zqlzdfqcabohv.website^
 ||zqmmambgpkdlv.site^
 ||zqmpenssnrzmc.site^
 ||zqo19c2ykwvuo5h6x.cfd^
@@ -94351,6 +94513,7 @@ youtube.com/get_video_info?*=adunit&
 ||ztdejvwylxmmu.space^
 ||ztdtzegka.com^
 ||zteeavqibjsgj.space^
+||ztikbatgfwfve.online^
 ||ztkiqlph6r1kpnvt7j3icp8o1xhp.cfd^
 ||ztkoujoouepkn.site^
 ||ztm.goaserv.com^
@@ -120299,6 +120462,7 @@ context.reverso.net##.more-examples-message
 context.reverso.net##.rca-no-ads-mobile
 context.reverso.net,krautundrueben.de,irasutoya.com##.mobilead
 controleng.com##.product-home--container
+controllerstech.com##.code-block:has(> [id^="rotator"])
 controllerstech.com,simpleflying.com##a[rel*="sponsored"]
 convars.com##.da14
 conveni.getnews.jp##.index-ad-banner
@@ -129891,6 +130055,7 @@ itsfoss.com##.sidebar #text-11 .wp-coupons
 itsfoss.com##.sidebar__section:has(> div[data-freestar-ad])
 itsfoss.com,linuxhandbook.com##.kg-bookmark-card
 itsfoss.com,linuxhandbook.com##a[href^="https://www.warp.dev"]
+itsfoss.com,searchenginejournal.com##a[rel="sponsored noopener"]
 ittefaq.com.bd###Ittefaq_popups
 ittefaq.com.bd##.mobiledesktopAnchorContainer
 ittoolspack.com,woxreview.com,aimtuto.com###antiAdB
@@ -141551,7 +141716,6 @@ searchenginejournal.com##.sej-unit
 searchenginejournal.com##.sss2_sllo_o3
 searchenginejournal.com##.sss_slo.sej-bbb-section
 searchenginejournal.com##.top_lead
-searchenginejournal.com##a[rel="sponsored noopener"]
 searchenginejournal.com##div[id^="Top_Dekstop_"]
 searchenginereports.net##.grammarly-overall
 searchenginereports.net##div[id^="theBdsy_"]
@@ -152343,7 +152507,7 @@ zol.com.cn#@##search_ad
 zstacklife.com#@#[href^="https://zstacklife.com/"] img
 
 ! ========================================================================
-! [3/6 추적 · 채굴 차단 (Tracking & Cryptomining)] — EasyPrivacy · Peter Lowe's list · NoCoin (59806 rules)
+! [3/6 추적 · 채굴 차단 (Tracking & Cryptomining)] — EasyPrivacy · Peter Lowe's list · NoCoin (59813 rules)
 ! ========================================================================
 %2Fevent.gif%3F
 %2Fo.gif&
@@ -163167,6 +163331,7 @@ omni.soundestlink.com$image
 ||answerscloud.com^$third-party
 ||answerswave.com^
 ||antblz.mediaworld.it^
+||antcarter.com^
 ||anthropologie.com/XgWM9nuH/init.js
 ||anti-cheat.info^$third-party
 ||antiadtape.com/stat/
@@ -165734,6 +165899,7 @@ omni.soundestlink.com$image
 ||bijouxbee.com^
 ||bikeexerciser.com^
 ||bikemag.com/.api/admiral
+||bikenapped.com^
 ||bikeparade.net^
 ||bikepaws.com^
 ||bikesboard.com^
@@ -166571,6 +166737,7 @@ omni.soundestlink.com$image
 ||butterly.com/node_modules/detect.js/detect.min.js
 ||buttonladybug.com^
 ||buyer.okiela.com^
+||buyerlogy.com^
 ||buzz.logility.com^
 ||buzz.neilsonmarketing.com^
 ||buzz.vocus.com^
@@ -173108,6 +173275,7 @@ omni.soundestlink.com$image
 ||esqjac.costakreuzfahrten.de^
 ||esqxrp.bonprix-fl.be^
 ||esri.nl.actonservice.com^
+||essaychambers.com^
 ||essaygiants.com^
 ||essayplanet.com^
 ||essayspin.com^
@@ -174069,6 +174237,7 @@ omni.soundestlink.com$image
 ||firmasset.com^
 ||first-id.fr^$third-party
 ||firstendpoint.com^
+||firsthoodie.com^
 ||firsthoughtstudios.com^
 ||firstpac.actonservice.com^
 ||firstparty.alloyio.com^
@@ -203266,6 +203435,7 @@ omni.soundestlink.com$image
 ||thron.com/shared/plugins/tracking/
 ||thronecdn.com/analytics/
 ||throtle.io^
+||thrownstone.net^
 ||thruport.com^
 ||thsnvv.hollywoodschaukel-paradies.de^
 ||thtk.temu.com^
@@ -206926,6 +207096,7 @@ omni.soundestlink.com$image
 ||tweakers.net/ajax/clicks/
 ||tweakers.nl/track/
 ||tweaktown.com/cms/mp3_track.php
+||tweetbuddy.com^
 ||tweetdeck.net.anwalt.de^
 ||twelvedawn.com^
 ||twentyerr.com^
@@ -212153,7 +212324,7 @@ omni.soundestlink.com$image
 ##.embed-responsive-trendmd
 
 ! ========================================================================
-! [4/6 방해 요소 (쿠키 · 앱 배너 · 팝업 · 기타)] — AdGuard Cookies · Mobile App · Popups · Other (43118 rules)
+! [4/6 방해 요소 (쿠키 · 앱 배너 · 팝업 · 기타)] — AdGuard Cookies · Mobile App · Popups · Other (43121 rules)
 ! ========================================================================
 -CookieInfo.
 -agree-cookies/
@@ -222191,6 +222362,7 @@ automoto.it##.acard
 automotogarage.ru##.subscribe-win
 autonews.com##.article-recommended
 autonews.fr##.bloc-netitmail
+autonews.ru,rbc.ru##.cta-socials-block
 autonocion.com###an-gfollow-wrap
 autonocion.com##.mn-nl
 autonomic.care###aj-cookie-banner
@@ -232705,7 +232877,6 @@ hoechsmann.com###fancybox-container-cookiewall
 hoeffner.de###cookieAcceptation
 hoerzu.de##.hz-android-banner
 hoerzu.de##.hz-ios-banner
-hof-eickhoff.de,mammut-dental.de,regenauer.press,emakin.com,blankensee.de,itw-swiss.ch,limakhotels.com,taliun.com,globaltvapp.net,ntgreekguy.com,ikbalthermal.com,sitemodify.com,wmespeakers.com###d-notification-bar
 hofats.com##.mag-newsletter-overlay-box-modal
 hofer.at##div[aria-labelledby="c-modal-label"]
 hoff.ru##.suggest-wrapper
@@ -233230,7 +233401,6 @@ icy-veins.com##div[class^="premium_banners"]
 id.sber.ru##div[class^="_mobileContent_"] > div[class^="css-"] > div[class^="css-"]:has(> p > a[href="https://www.sberbank.ru/privacy/cookies"])
 id.sber.ru##div[data-testid="CookiesBanner"]
 idahopress.com###tncms-region-article_top_content
-idahopress.com,noicompriamoauto.it##.signup-wrapper
 idahopress.com,wataugademocrat.com##.promo-designer-modal
 idaprikol.ru###App > div._0sJI
 idata.com.tr##.cookie-jvns
@@ -237793,6 +237963,7 @@ matrixetf.finance##.bottom_Policy
 matsukiyococokara-online.com##.sg_footerfixed
 mattermost.com##.module-gdpr-acceptance
 matterport.com##div[class^="CookieModal_CookieModal"]
+mattisgym.de,paulpadel.com##.con-kit-component-cookie-banner__backdrop
 mattsfitchef.com##.convertkit-form
 mattsfitchef.com##.wp-block-group:has(> div.block-email)
 matzoo.pl###menu_left a[title="wykup strefę"]
@@ -241917,7 +242088,6 @@ paulaschoice.com##div[class*="SignUpModalstyles__StickyTag"]
 paulgreen-shop.de##.footer_mitte
 paulgreen-shop.de,schuhe-lueke.de,geox-shop.de###P_Consent_Manager
 paulig.ru###cookies-disclaimer-block
-paulpadel.com##.con-kit-component-cookie-banner__backdrop
 paulserban.eu,bashinform.ru,buffalowildwings.com##[class^="cookieBanner_"]
 pauta.cl###suscripcion
 pauta.cl##.sticky-relacionados
@@ -242030,6 +242200,7 @@ pcwelt.de##a[href^="http://newsletter.pcwelt.de"]
 pcworld.com##.howto-video
 pcworld.es##.videoContainer.standalone--infeed > .outer-wrapper
 pcz.pl,pwr.edu.pl###info_c_box
+pdbrehm.de,hof-eickhoff.de,mammut-dental.de,regenauer.press,emakin.com,blankensee.de,itw-swiss.ch,limakhotels.com,taliun.com,globaltvapp.net,ntgreekguy.com,ikbalthermal.com,sitemodify.com,wmespeakers.com###d-notification-bar
 pddmaster.ru##div[id^="obzor"]
 pdf-xchange.com##.cookie-fixed-hint
 pdf-xchange.eu###someone-purchased
@@ -244008,6 +244179,7 @@ rbc.ru##.article__text > div.article__special_container:has(> p > strong > a[hre
 rbc.ru##.article__text > div.article__special_container:has(> p a[href="https://max.ru/rbc_pro"])
 rbc.ru##.article__text > div.article__special_container:has(> p strong a[href="https://t.me/rbcspb"])
 rbc.ru##.article__text > p:has(> strong > a[href^="https://t.me/"])
+rbc.ru##.cta-social-block
 rbc.ru##.fox-fallback[style="width: 300px; height: 600px;"]
 rbc.ru##.js-company-news-slider-wrapper
 rbc.ru##.js-index-doscroll-pro
@@ -246943,6 +247115,7 @@ sportpanorama.by##.b-bottom-plates-section
 sportpari.by##.cms-modules > div.page__item:has(a[href="https://sportpari.by/application/android"])
 sportpari.by##.modal_cookies
 sportplaza.hu###spcookieoverlay
+sportrbc.ru##.article__special_container
 sportrbc.ru##.news-bar
 sports.khan.co.kr##.wrap_servicelink
 sports.kz##.telegram_sports
@@ -252443,6 +252616,7 @@ wireless-bolt.hu###cookieusing
 wiretech.cz##.mainPrivacyModal
 wirexapp.com##wx-cookie-policy-notification
 wirkaufendeinauto.de###cookie-text-banner
+wirkaufendeinauto.de,idahopress.com,noicompriamoauto.it##.signup-wrapper
 wirleben.de##.custom-vue-modal--app
 wirtualnemedia.pl,wp.pl##.wp-push-main-container
 wisden.com##.footer-subscription-panel
@@ -255275,7 +255449,7 @@ zoom.us#@##onetrust-consent-sdk
 zsedrive.sk#@#.cookie-banner:not(body):not(html)
 
 ! ========================================================================
-! [5/6 안티 애드블록 · 우회 광고 대응 (Anti-Adblock & Anti-Circumvention)] — Adblock Warning Removal List · ABP Filters (anti-cv) (4027 rules)
+! [5/6 안티 애드블록 · 우회 광고 대응 (Anti-Adblock & Anti-Circumvention)] — Adblock Warning Removal List · ABP Filters (anti-cv) (4029 rules)
 ! ========================================================================
 &ADFAssetID=$media,domain=expres.cz|auto.cz|autorevue.cz|maminka.cz|reflex.cz|blesk.cz|dama.cz|e15.cz|mojezdravi.cz|zeny.cz|zive.cz
 &ADFAssetID=$media,domain=www.ahaonline.cz|info.cz|onetv.cz|iprima.cz
@@ -255319,6 +255493,7 @@ zsedrive.sk#@#.cookie-banner:not(body):not(html)
 /^https:\/\/[^\/]+\/(init|status)\?(code=[^&]+&)?sk=[a-z0-9]+/$domain=bedienungsanleitu.ng|bruksanvisni.ng|bruksanvisningpdf.no|handleidi.ng|hasznalati-utasitasok.hu|huang-dan.vn|instrukcjaobslugipdf.pl|juhend.ee|kayttooh.je|kullanimkilavuzu.com.tr|manual.ar|manual.bo|manual.com.ve|manual.cr|manualdeinstructiuni.ro|manual.do|manual.ec|manualeduso.it|manualeitaliano.it|manuales.com.co|manuales.mx|manual.gt|manual.hn|manual.md|manual.nz|manual.pa|manualpdf.cl|manualpdf.co.il|manualpdf.com.br|manualpdf.es|manualpdf.in|manualpdf.pt|manualpdf.us|manual.pe|manua.ls|manuals.ca|manuals.co.uk|manualsearcher.com|manual.sv|manualypdf.cz|modesdemploi.fr|pdfmanualer.dk|petunjuk.co.id|prirocnikpdf.si|prirucky.sk|prirucnici.hr|rokasgramataspdf.lv|uputstvo.rs|usermanuals.au|vadovaspdf.lt|xn----2lbcmca4cdtsdb1c.gr|xn--80aaexjatkpdggghih8b1a2yhv.com.ua|xn--80adah2aybmok5f.bg|xn--80aweql3c59aea5q.xn--80ao21a|xn--cck4d8b3a5a.jp|xn--pgbibcr5haie7b.xn--ngbc5azd|xn--vg1b14l6tk.xn--3e0b707e
 /^https:\/\/[^\/]+\/[a-z0-9_-]+(\.js)?$/$script,third-party,domain=bedienungsanleitu.ng|bruksanvisni.ng|bruksanvisningpdf.no|handleidi.ng|hasznalati-utasitasok.hu|huang-dan.vn|instrukcjaobslugipdf.pl|juhend.ee|kayttooh.je|kullanimkilavuzu.com.tr|manual.ar|manual.bo|manual.com.ve|manual.cr|manualdeinstructiuni.ro|manual.do|manual.ec|manualeduso.it|manualeitaliano.it|manuales.com.co|manuales.mx|manual.gt|manual.hn|manual.md|manual.nz|manual.pa|manualpdf.cl|manualpdf.co.il|manualpdf.com.br|manualpdf.es|manualpdf.in|manualpdf.pt|manualpdf.us|manual.pe|manua.ls|manuals.ca|manuals.co.uk|manualsearcher.com|manual.sv|manualypdf.cz|modesdemploi.fr|pdfmanualer.dk|petunjuk.co.id|prirocnikpdf.si|prirucky.sk|prirucnici.hr|rokasgramataspdf.lv|uputstvo.rs|usermanuals.au|vadovaspdf.lt|xn----2lbcmca4cdtsdb1c.gr|xn--80aaexjatkpdggghih8b1a2yhv.com.ua|xn--80adah2aybmok5f.bg|xn--80aweql3c59aea5q.xn--80ao21a|xn--cck4d8b3a5a.jp|xn--pgbibcr5haie7b.xn--ngbc5azd|xn--vg1b14l6tk.xn--3e0b707e
 /^https:\/\/[^\/]+\/[a-z0-9_-]+\.js$/$script,third-party,domain=bedienungsanleitu.ng|bruksanvisni.ng|bruksanvisningpdf.no|handleidi.ng|hasznalati-utasitasok.hu|huang-dan.vn|instrukcjaobslugipdf.pl|juhend.ee|kayttooh.je|kullanimkilavuzu.com.tr|manual.ar|manual.bo|manual.com.ve|manual.cr|manualdeinstructiuni.ro|manual.do|manual.ec|manualeduso.it|manualeitaliano.it|manuales.com.co|manuales.mx|manual.gt|manual.hn|manual.md|manual.nz|manual.pa|manualpdf.cl|manualpdf.co.il|manualpdf.com.br|manualpdf.es|manualpdf.in|manualpdf.pt|manualpdf.us|manual.pe|manua.ls|manuals.ca|manuals.co.uk|manualsearcher.com|manual.sv|manualypdf.cz|modesdemploi.fr|pdfmanualer.dk|petunjuk.co.id|prirocnikpdf.si|prirucky.sk|prirucnici.hr|rokasgramataspdf.lv|uputstvo.rs|usermanuals.au|vadovaspdf.lt|xn----2lbcmca4cdtsdb1c.gr|xn--80aaexjatkpdggghih8b1a2yhv.com.ua|xn--80adah2aybmok5f.bg|xn--80aweql3c59aea5q.xn--80ao21a|xn--cck4d8b3a5a.jp|xn--pgbibcr5haie7b.xn--ngbc5azd|xn--vg1b14l6tk.xn--3e0b707e
+/^https:\/\/[^\/]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9]+\/[a-zA-Z0-9_-]{12,}\.js$/$script,third-party,match-case,domain=fantasyfootballscout.co.uk|nextchessmove.com|famousbirthdays.com|nameberry.com
 /^https:\/\/[a-z0-9.-]+\/(?:[a-z0-9_-]+~[a-z0-9._-]+|_[A-Za-z0-9._-]+)\/[A-Za-z0-9_-]{5,}\.js/$script,third-party,match-case,domain=4runner6g.com|addictinggames.com|artnews.com|bab.la|base64decode.org|billboard.com|bronco6g.com|broncosportforum.com|canadaradiostations.com|canli-radyo-dinle.com|carsized.com|civicx.com|civicxi.com|comingsoon.net|cults3d.com|cybertruckownersclub.com|deadline.com|dogtime.com|emisoras-puertorico.com|emisorascolombianas.co|f150gen14.com|f150lightningforum.com|fandom.com|financialpost.com|fmradiofree.com|footwearnews.com|goldderby.com|hollywoodreporter.com|index.hr|indiewire.com|integraforums.com|intelligencer.ca|internetradio-horen.de|internetradio-schweiz.ch|jeepgladiatorforum.com|jlwranglerforums.com|leaderpost.com|lfpress.com|macanevowners.com|macheforum.com|mavericktruckclub.com|momtastic.com|montrealgazette.com|mustang6g.com|mustang7g.com|mytuner-radio.com|nationalpost.com|nissanzclub.com|pembrokeobserver.com|radio-ao-vivo.com|radio-australia.org|radio-belgie.be|radio-canada-online.com|radio-danmark.dk|radio-dominicana.com|radio-ecuador.org|radio-en-ligne.fr|radio-en-vivo.mx|radio-espana.es|radio-hk.com|radio-hrvatska.com|radio-italiane.it|radio-korea.com|radio-maroc.org|radio-nederland.nl|radio-new-zealand.co.nz|radio-norge.org|radio-osterreich.at|radio-philippines.com|radio-polska.pl|radio-singapore.com|radio-south-africa.co.za|radio-stations.co.nz|radio-suomi.com|radio-sveriges.se|radio-thai.com|radio-ua.com|radio-uk.co.uk|radioindia.in|radioindonesia.org|radiojapan.org|radiomalaysia.org|radios-argentinas.org|radios-bolivia.com|radios-chilenas.com|radios-guatemala.com|radios-online.pt|radios-uruguay.com|radios-venezuela.com|radiosdelperu.com.pe|radiosdelperu.pe|radiotaiwan.tw|ranger5g.com|ranger6g.com|recorder.ca|reuters.com|rivianforums.com|robbreport.com|sat24.com|savvytime.com|slateforums.com|sourcingjournal.com|spanjevandaag.com|speisekarte.de|sportico.com|standard-freeholder.com|stocktwits.com|superherohype.com|tacoma4g.com|taycanforum.com|thefashionspot.com|thegrowthop.com|thestarphoenix.com|thewhig.com|timminspress.com|u.gg|vibe.com|weerplaza.nl|welt.de|windsorstar.com|wwd.com
 /^https:\/\/[a-z0-9.-]+\/(?:[a-z0-9_-]+~[a-z0-9._-]+|_[a-z0-9._-]+)\/[A-Za-z0-9_-]{5,}\.js/$script,third-party,match-case,domain=4runner6g.com|addictinggames.com|artnews.com|bab.la|base64decode.org|billboard.com|bronco6g.com|broncosportforum.com|canadaradiostations.com|canli-radyo-dinle.com|carsized.com|civicx.com|civicxi.com|comingsoon.net|cults3d.com|cybertruckownersclub.com|deadline.com|dogtime.com|emisoras-puertorico.com|emisorascolombianas.co|euronews.com|f150gen14.com|f150lightningforum.com|fandom.com|financialpost.com|fmradiofree.com|footwearnews.com|goldderby.com|hollywoodreporter.com|index.hr|indiewire.com|integraforums.com|intelligencer.ca|internetradio-horen.de|internetradio-schweiz.ch|jeepgladiatorforum.com|jlwranglerforums.com|leaderpost.com|lfpress.com|macanevowners.com|macheforum.com|mavericktruckclub.com|momtastic.com|montrealgazette.com|mustang6g.com|mustang7g.com|mytuner-radio.com|nationalpost.com|nissanzclub.com|pembrokeobserver.com|radio-ao-vivo.com|radio-australia.org|radio-belgie.be|radio-canada-online.com|radio-danmark.dk|radio-dominicana.com|radio-ecuador.org|radio-en-ligne.fr|radio-en-vivo.mx|radio-espana.es|radio-hk.com|radio-hrvatska.com|radio-italiane.it|radio-korea.com|radio-maroc.org|radio-nederland.nl|radio-new-zealand.co.nz|radio-norge.org|radio-osterreich.at|radio-philippines.com|radio-polska.pl|radio-singapore.com|radio-south-africa.co.za|radio-stations.co.nz|radio-suomi.com|radio-sveriges.se|radio-thai.com|radio-ua.com|radio-uk.co.uk|radioindia.in|radioindonesia.org|radiojapan.org|radiomalaysia.org|radios-argentinas.org|radios-bolivia.com|radios-chilenas.com|radios-guatemala.com|radios-online.pt|radios-uruguay.com|radios-venezuela.com|radiosdelperu.com.pe|radiosdelperu.pe|radiotaiwan.tw|ranger5g.com|ranger6g.com|recorder.ca|reuters.com|rivianforums.com|robbreport.com|sat24.com|savvytime.com|slateforums.com|sourcingjournal.com|spanjevandaag.com|speisekarte.de|sportico.com|standard-freeholder.com|stocktwits.com|superherohype.com|tacoma4g.com|taycanforum.com|thefashionspot.com|thegrowthop.com|thestarphoenix.com|thewhig.com|timminspress.com|u.gg|vibe.com|weerplaza.nl|welt.de|windsorstar.com|wwd.com
 /^https:\/\/[a-z0-9.-]+\/(?:[b-df-hj-np-tv-z][aeiou])+[b-df-hj-np-tv-z]?\/(?:[b-df-hj-np-tv-z][aeiou])+[b-df-hj-np-tv-z]?\/(?:[b-df-hj-np-tv-z][aeiou])+[b-df-hj-np-tv-z]?\/[A-Za-z0-9_.-]+\.js$/$script,third-party,match-case,domain=bandsintown.com|canli-radyo-dinle.com|dictionary.cambridge.org|emisorascolombianas.co|radio-espana.es|ranger6g.com
@@ -255446,6 +255621,7 @@ zsedrive.sk#@#.cookie-banner:not(body):not(html)
 /rass7.*.js^$script,domain=upornia.com|vjav.com
 /rollbar.min.css$script,domain=streamingnow.mov
 /s/js/ssu.v2.js?v=*^$domain=bigtitslust.com|freeporn8.com|maturetubehere.com
+/script/Y2FyZGdhbWVzLmlv.js$script,third-party,domain=cardgames.io
 /script/ant23eKtlNebyNqkydqf1Jmc2HFMPd.js$script,domain=leboncoin.fr
 /script/suurl5.php?$xmlhttprequest,domain=strcsh.xyz|streame.center|streamec.st|totalsporteki.st|totalsportek.vg|totalsportekhd.st|cricwatch.io|tennisonline.im|posamari.me|sportfusion.me|nbabox.im|ntv.st|ntvs.cx|ntv.cx|asiaflix.in|casthill.net|nativesurge.net|embedtv-5.icu|animeunity.co|animeunity.so|animeunity.to|pornhoarder.tv|pornhoarder.net|dlhd.so|dlhd.dad|dlhd.link|vidsrc.to|vidsrc.net|vidsrc.xyz|vidsrc.me|vidsrc.sh|builddiamond.net|playdede.link|enlaces.fi|audioz.download|ricstream.me|anime4i.vip|vipleague.vg|vipleague.im|vipleague.io|swipebreed.net|eurekaddl.lat|sanet.st|buffsports.sk|buffsports.io|buffsports.me
 /scripts/os.js^$script,domain=cineby.sc|cineby.cc
@@ -255664,7 +255840,6 @@ seznamzpravy.cz/*ssp.js
 ||admonishdecisiveyetnow.com^
 ||adolescentanywhere.com^
 ||adolescentewe.com^
-||adorablebagel.com^
 ||adorableplate.org^
 ||ads.nextdoor.com/public/pixel/ndp.js$domain=golfgalaxy.com|dickssportinggoods.com
 ||adscat.ru^$third-party
@@ -255721,7 +255896,6 @@ seznamzpravy.cz/*ssp.js
 ||ampscamp.net^$domain=addictinggames.com|convertcase.net|coolmathgames.com|dailykos.com|danslescoulisses.com|deseret.com|eater.com|gamebanana.com|gameslantern.com|hayertv.com|icy-veins.com|knowyourmeme.com|prydwen.gg|sporcle.com|the-independent.com|wowhead.com|boredpanda.com|nj.com|theweathernetwork.com|wusa9.com|11alive.com|9news.com|kgw.com|denofgeek.com|ebaumsworld.com|weather.com|10tv.com|12news.com|13newsnow.com|13wmaz.com|arcwestmichigan.com|cbs19.tv|dailypassport.com|guideauto.com|historyfacts.com|kagstv.com|kare11.com|kcentv.com|khou.com|kiiitv.com|kvue.com|localmemphis.com|mediaite.com|myfoxzone.com|nbcsports.com|nightlife.ca|quizdaily.com|rocketcitynow.com|telemundoaustin.com|thv11.com|tonbarbier.com|wbir.com|wcnc.com|weareiowa.com|wfaa.com|wfmynews2.com|wgrz.com|wkyc.com|wltx.com|wnep.com|worddaily.com|wordgenius.com|wqad.com|wwltv.com
 ||amselragman.com^
 ||amucresol.com^
-||amusedcactus.com^
 ||amusedstudent.com^
 ||amusementmorning.com^
 ||amusingengine.me^
@@ -255964,6 +256138,7 @@ seznamzpravy.cz/*ssp.js
 ||capablejeans.com^
 ||capital-order.pro^
 ||capmaneleazar.com^
+||cardgames.io/shared/lib/fstar-shield.js$script
 ||caringsnow.com^
 ||caringzinc.com^
 ||caromedlusk.com^
@@ -256792,6 +256967,7 @@ seznamzpravy.cz/*ssp.js
 ||hairyalligatorviolently.com^
 ||haltesetouts.cfd^
 ||hambonejataco.com^
+||handybonsai.com^
 ||handyfield.com^
 ||happysponge.com^
 ||harbor-quiet-cdn-98.workers.dev^
@@ -256931,7 +257107,7 @@ seznamzpravy.cz/*ssp.js
 ||html-load.com^$script,domain=whathifi.com
 ||html-load.com^$script,domain=whowhatwear.com
 ||html-load.com^$script,domain=windowscentral.com
-||html-load.com^$script,xmlhttprequest,domain=convertcase.net|manta.com|wfmz.com|golf-live.at|eurointegration.com.ua|sourceforge.net|bab.la|pons.com|loawa.com|gazetaprawna.pl|malaymail.com|winfuture.de|dictionary.cambridge.org|collinsdictionary.com|sankei.com|timesofindia.indiatimes.com|gutefrage.net|tz.de
+||html-load.com^$script,xmlhttprequest,domain=convertcase.net|manta.com|wfmz.com|golf-live.at|eurointegration.com.ua|sourceforge.net|bab.la|pons.com|loawa.com|gazetaprawna.pl|malaymail.com|winfuture.de|dictionary.cambridge.org|collinsdictionary.com|sankei.com|timesofindia.indiatimes.com|tz.de
 ||html-load.com^$script,xmlhttprequest,domain=golfmonthly.com
 ||html-load.com^$script,xmlhttprequest,domain=weerplaza.nl
 ||hucklelugging.com^
@@ -257121,7 +257297,6 @@ seznamzpravy.cz/*ssp.js
 ||leudsarriba.com^
 ||libelzowie.com^
 ||libraryscout.com^
-||lichtsplaters.com^
 ||lieusjabbed.com^
 ||liftjoinant.com^
 ||ligninkeftiu.com^
@@ -257356,7 +257531,6 @@ seznamzpravy.cz/*ssp.js
 ||nucleonfashing.com^
 ||nudgesplityowza.com^
 ||nutritiousbean.com^
-||nuvorel.xyz^
 ||obanlazed.com^
 ||obdtfijian.com^
 ||obeliacallay.com^
@@ -257517,7 +257691,6 @@ seznamzpravy.cz/*ssp.js
 ||proceduresto3.net^
 ||productivepear.com^
 ||prognosiscoloredpractical.com^
-||project1service.com^
 ||pssthumidity.com^
 ||psstyakuponfast.com^
 ||psychedelicchess.com^
@@ -257548,7 +257721,6 @@ seznamzpravy.cz/*ssp.js
 ||quiet-beggar.site^
 ||quiet-river-cdn-59.workers.dev^
 ||quiet-slate-cdn-63.workers.dev^
-||quietmaple.info^
 ||quiltquick.com^
 ||quintwoy.com^
 ||quinzehoddins.com^
@@ -257636,7 +257808,6 @@ seznamzpravy.cz/*ssp.js
 ||rosasyndic.com^
 ||roundvast.com^
 ||rstprgapipt.com/*.xml?$xmlhttprequest
-||rtisuitly.com^
 ||ruddytoph.com^
 ||ruderalweiring.com^
 ||rundowndeep.com^
@@ -257684,7 +257855,6 @@ seznamzpravy.cz/*ssp.js
 ||sculshbises.com^
 ||sdeathteacup.com^
 ||sdefx.cloud/js/acheck.js
-||sealcoral.info^
 ||seamylygeum.com^
 ||secretvelvety.com^
 ||securepubads.g.doubleclick.net/gampad/ads?$domain=golfgalaxy.com|dickssportinggoods.com
@@ -257823,6 +257993,7 @@ seznamzpravy.cz/*ssp.js
 ||spiritednow.xyz/ad^$subdocument,domain=pressian.com
 ||spiritedprefer.com^
 ||splendidanise.com^
+||splendidcello.info^
 ||spleniidizzy.com^
 ||splitolivile.qpon^
 ||spoonscoerect.cyou^
@@ -257840,10 +258011,12 @@ seznamzpravy.cz/*ssp.js
 ||startingcars.com^
 ||startsequin.cfd^
 ||static.game-state.com/images/main/alert/replacement/
+||stats.mapple.fun^$xmlhttprequest,ping,domain=stellar.rip
 ||steadycoast.pro^
 ||steadycopper.com^
 ||steadygarden.org^
 ||steedbee.com^
+||stellar.rip/api/ui/assets/*$script
 ||sterolsawaited.com^
 ||stg.cash.expertminus.com^$script,domain=base64decode.org
 ||stg.fuel.norexceptdrug.com^$domain=doviz.com
@@ -257983,6 +258156,8 @@ seznamzpravy.cz/*ssp.js
 ||thimpardas.com^
 ||thirstytwig.com^
 ||tholoslobed.com^
+||thothd.com/ads/native/
+||thothd.com/cdn/ads-loader.js^$script
 ||thousegnetum.com^
 ||thummingnats.com^
 ||thunderingtendency.com^
@@ -258099,6 +258274,7 @@ seznamzpravy.cz/*ssp.js
 ||unwrapsstow.cyou^
 ||up4stream.com/*.mp4^$domain=ups2up.fun
 ||upbeatdualyahoo.com^
+||upbeatflag.com^
 ||upcurlgleet.cyou^
 ||uprightfondly.com^
 ||upscaledigest.com^
