@@ -4,9 +4,6 @@
 name: Update allinone-abp.txt
 
 on:
-  schedule:
-    # 매일 04:00 KST (UTC 19:00) — 한국 시간 새벽 4시
-    - cron: "0 19 * * *"
   workflow_dispatch:
 
 permissions:
@@ -16,13 +13,21 @@ concurrency:
   group: update-allinone-abp
   cancel-in-progress: false
 
+defaults:
+  run:
+    shell: bash
+
 jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    env:
+      TZ: Asia/Seoul
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -30,10 +35,36 @@ jobs:
           python-version: "3.12"
 
       - name: Build allinone-abp.txt (main + ultra)
-        run: python3 scripts/build_abp.py --check-diff --stats-json | tee build.log
+        run: |
+          set -euo pipefail
+          python3 scripts/build_abp.py --check-diff --stats-json | tee build.log
+
+      - name: Verify generated outputs
+        run: |
+          set -euo pipefail
+          check_file() {
+            local file="$1" min_rules="$2"
+            test -s "$file" || { echo "::error::$file 파일이 비어 있거나 없습니다."; exit 1; }
+            local first_line
+            first_line="$(head -n 1 "$file" | tr -d '\r')"
+            if [ "$first_line" != "[Adblock Plus 2.0]" ]; then
+              echo "::error::$file 헤더 오류: '$first_line'"
+              exit 1
+            fi
+            local rules
+            rules="$(awk 'NF && !/^!/ && !/^\[/{c++} END{print c+0}' "$file")"
+            echo "$file 규칙 수: $rules (최소 기준: $min_rules)"
+            if [ "$rules" -lt "$min_rules" ]; then
+              echo "::error::$file 규칙 수 급감 ($rules < $min_rules) — 푸시를 중단합니다."
+              exit 1
+            fi
+          }
+          check_file allinone-abp.txt 200000
+          check_file allinone-abp-ultra.txt 400000
 
       - name: Commit and push if rules changed
         run: |
+          set -euo pipefail
           if git diff --quiet -- allinone-abp.txt allinone-abp-ultra.txt; then
             echo "규칙 변경 없음 — 커밋을 생략합니다."
             exit 0
@@ -41,15 +72,34 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add allinone-abp.txt allinone-abp-ultra.txt
-          git commit -m "chore: allinone-abp 필터 자동 갱신 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST'))"
-          git push
+          git commit -m "chore: allinone-abp 필터 자동 갱신 ($(date '+%Y-%m-%d %H:%M KST'))"
+          for attempt in 1 2 3; do
+            if git push; then
+              echo "푸시 완료 (시도 $attempt/3)"
+              exit 0
+            fi
+            echo "푸시 재시도 준비 ($attempt/3)..."
+            git pull --rebase origin main
+          done
+          echo "::error::푸시 3회 모두 실패"
+          exit 1
 
       - name: Append build summary
         if: always()
         run: |
+          set -uo pipefail
           {
-            echo "### allinone-abp 필터 빌드 결과"
+            echo "### allinone-abp 필터 빌드 결과 ($(date '+%Y-%m-%d %H:%M KST'))"
+            echo ""
+            for f in allinone-abp.txt allinone-abp-ultra.txt; do
+              if [ -f "$f" ]; then
+                rules="$(awk 'NF && !/^!/ && !/^\[/{c++} END{print c+0}' "$f")"
+                ver="$(grep -m1 '^! Version:' "$f" || true)"
+                echo "- **$f**: ${rules} 규칙 (${ver#! })"
+              fi
+            done
+            echo ""
             echo '```'
-            if [ -f build.log ]; then grep -v '^\[fetch\]' build.log | sed -n '1,90p'; fi
+            if [ -f build.log ]; then grep -v '^\[fetch\]' build.log | sed -n '1,100p'; fi
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
